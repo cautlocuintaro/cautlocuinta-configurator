@@ -1,0 +1,14 @@
+{
+  // Configuratorul Cautlocuinta: fișiere statice, servite doar pe cautlocuinta.solutions/configurator
+  "name": "cautlocuinta-configurator",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./public",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none"
+  },
+  "routes": [
+    { "pattern": "cautlocuinta.solutions/configurator*", "zone_name": "cautlocuinta.solutions" }
+  ]
+}

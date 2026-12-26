@@ -1,0 +1,217 @@
+{
+  "schema_version": "1.0",
+  "id": "CLC-5127",
+  "source": { "system": "pro.CLC", "listing_id": 5127, "updated_at": "2026-12-04T10:00:00+02:00" },
+  "transaction": "rent",
+  "status": "available",
+  "available_from": "Imediat",
+  "property_type": "Apartament",
+  "title": "Apartament 2 camere, Sălaj, mobilat",
+  "headline": { "lines": ["Două camere.", "Mobilat complet."], "muted": "Te muți mâine." },
+  "summary": "Apartament de 2 camere, 52 m² utili, etaj 3, în zona Sălaj. Mobilat și utilat, cu termopane și ușă metalică. Tramvaiul la 3 minute pe jos, Liberty Center la 15.",
+  "description": "Apartament de 2 camere situat în zona Sălaj din București, la etajul 3, potrivit pentru cei care caută o locuință funcțională și ușor de integrat în ritmul orașului. Cu o suprafață utilă de 52 m², oferă un spațiu echilibrat, ușor de organizat pentru locuit zilnic. Este mobilat, astfel încât mutarea poate fi făcută rapid, fără efortul amenajării de la zero.",
+  "description_title": ["Gata de locuit,", "din prima zi."],
+  "badges": [
+    { "text": "Disponibil imediat", "tone": "ok" },
+    { "text": "Renovat, mobilat modern", "tone": "ok" }
+  ],
+  "hero_facts": [
+    { "b": "Tramvai", "t": "la 3 min pe jos" },
+    { "b": "Liberty Center", "t": "la 1,1 km" },
+    { "b": "Lidl", "t": "la 4 min" },
+    { "b": "Școala 127", "t": "la 7 min" },
+    { "b": "chirie", "t": "în media zonei" }
+  ],
+  "location": {
+    "city": "București", "sector": "Sector 5", "zone": "Sălaj",
+    "lat": 44.3985, "lng": 26.0625, "privacy_radius_m": 400, "address_public": false
+  },
+  "price": { "amount": 450, "currency": "EUR", "period": "month", "negotiable": false, "note": "+ întreținere · garanție 1 lună" },
+  "specs": {
+    "rooms": 2, "bathrooms": 1, "usable_area": 52, "built_area": 60, "balcony_area": 4,
+    "layout": "Decomandat", "floor": 3, "floors_total": 4, "furnished": "Mobilat complet", "max_people": 2
+  },
+  "highlights": [
+    { "icon": "▣", "title": "Tramvaiul la 3 minute reale", "text": "Stația Sălaj, pe traseu pietonal. Autobuz la 4 minute." },
+    { "icon": "◉", "title": "Cumpărături la 4 minute", "text": "Lidl și Mega Image sub 5 minute; Piața Rahova la 12." },
+    { "icon": "▦", "title": "Mobilat și utilat", "text": "Canapea, pat, bucătărie echipată, mașină de spălat, frigider, TV." },
+    { "icon": "☺", "title": "Potrivit pentru 1–2 persoane", "text": "Cuplu sau persoană singură; animale de companie: la discuție." }
+  ],
+  "features": [
+    { "label": "Etaj", "value": "3 din 4", "source": "verified" },
+    { "label": "Mobilare", "value": "Mobilat complet", "source": "verified" },
+    { "label": "Încălzire", "value": "Centrală proprie pe gaz", "source": "verified" },
+    { "label": "Geamuri / ușă", "value": "Termopane · ușă metalică", "source": "verified" },
+    { "label": "Electrocasnice", "value": "Frigider, mașină de spălat, cuptor, TV", "source": "verified" },
+    { "label": "Băi", "value": "1 baie cu cadă, gresie și faianță", "source": "verified" },
+    { "label": "Pardoseli", "value": "Parchet în camere, gresie în baie", "source": "verified" },
+    { "label": "Internet / TV", "value": "Fibră disponibilă (Digi) · cablu TV", "source": "owner" },
+    { "label": "Întreținere lunară", "value": "~350 lei iarna · ~180 lei vara", "source": "owner", "note": "1–2 persoane" },
+    { "label": "Asociație de proprietari", "value": "Da · administrare activă", "source": "owner" },
+    { "label": "Animale de companie", "value": "La discuție cu proprietarul", "source": "owner" },
+    { "label": "Parcare", "value": "Pe stradă, fără loc dedicat", "source": "verified" }
+  ],
+  "rooms": [
+    { "id": "living", "name": "Living", "area": 19.6, "x": 22, "y": 22, "w": 230, "h": 170 },
+    { "id": "buc", "name": "Bucătărie", "area": 8.4, "x": 254, "y": 22, "w": 120, "h": 120 },
+    { "id": "d1", "name": "Dormitor", "area": 13.2, "x": 376, "y": 22, "w": 122, "h": 200 },
+    { "id": "hol", "name": "Hol", "area": 5.1, "x": 254, "y": 144, "w": 120, "h": 78 },
+    { "id": "baie", "name": "Baie", "area": 4.2, "x": 254, "y": 224, "w": 120, "h": 70 },
+    { "id": "deb", "name": "Debara", "area": 1.5, "x": 22, "y": 194, "w": 60, "h": 50 },
+    { "id": "balc", "name": "Balcon", "area": 4.0, "x": 22, "y": 246, "w": 230, "h": 60, "outdoor": true }
+  ],
+  "media": {
+    "photos": [
+      { "src": "media/CLC-5127/living.jpg", "caption": "Living" },
+      { "src": "media/CLC-5127/dormitor.jpg", "caption": "Dormitor" },
+      { "src": "media/CLC-5127/bucatarie.jpg", "caption": "Bucătărie" },
+      { "src": "media/CLC-5127/baie.jpg", "caption": "Baie" },
+      { "src": "media/CLC-5127/hol.jpg", "caption": "Hol" }
+    ],
+    "video": null,
+    "tour_360": null
+  },
+  "poi": {
+    "essential": [
+      { "icon": "▣", "category": "Tramvai", "name": "Stația Sălaj · liniile 7, 32", "distance": "240 m", "time": "3 min pe jos", "lat": 44.3975, "lng": 26.0605 },
+      { "icon": "▣", "category": "Autobuz", "name": "Stația Sălaj · 117, 139, 220, 232", "distance": "310 m", "time": "4 min pe jos", "lat": 44.4000, "lng": 26.0650 },
+      { "icon": "M", "category": "Metrou", "name": "Eroii Revoluției · M2", "distance": "2,3 km", "time": "9 min cu tramvaiul 7", "lat": 44.4030, "lng": 26.0895, "metro": true },
+      { "icon": "◉", "category": "Supermarket", "name": "Lidl Sălaj", "distance": "290 m", "time": "4 min pe jos", "lat": 44.3995, "lng": 26.0595 },
+      { "icon": "◉", "category": "Supermarket", "name": "Mega Image Sălaj", "distance": "380 m", "time": "5 min pe jos", "lat": 44.3965, "lng": 26.0660 },
+      { "icon": "▤", "category": "Piață agroalimentară", "name": "Piața Rahova", "distance": "950 m", "time": "12 min pe jos", "lat": 44.4045, "lng": 26.0680 },
+      { "icon": "+", "category": "Farmacie", "name": "Catena Sălaj", "distance": "200 m", "time": "3 min pe jos", "lat": 44.3990, "lng": 26.0640 },
+      { "icon": "✚", "category": "Clinică", "name": "Policlinica Rahova", "distance": "850 m", "time": "11 min pe jos", "lat": 44.4040, "lng": 26.0700 },
+      { "icon": "⌂", "category": "Spital de urgență", "name": "Spitalul Universitar de Urgență", "distance": "3,6 km", "time": "12 min cu mașina" },
+      { "icon": "◐", "category": "Grădiniță", "name": "Grădinița nr. 205", "distance": "420 m", "time": "5 min pe jos", "lat": 44.3960, "lng": 26.0610 },
+      { "icon": "◑", "category": "Școală", "name": "Școala Gimnazială nr. 127", "distance": "540 m", "time": "7 min pe jos", "lat": 44.3955, "lng": 26.0665 },
+      { "icon": "◒", "category": "Liceu", "name": "Liceul Teoretic Dimitrie Bolintineanu", "distance": "1,1 km", "time": "14 min pe jos" },
+      { "icon": "❀", "category": "Parc", "name": "Parcul Humulești", "distance": "750 m", "time": "9 min pe jos", "lat": 44.3940, "lng": 26.0570 },
+      { "icon": "☺", "category": "Loc de joacă", "name": "Parc Sălaj (între blocuri)", "distance": "300 m", "time": "4 min pe jos" },
+      { "icon": "◧", "category": "Mall", "name": "Liberty Center", "distance": "1,1 km", "time": "14 min pe jos · 2 stații tramvai", "lat": 44.4060, "lng": 26.0760 },
+      { "icon": "◎", "category": "Hypermarket", "name": "Kaufland Vulcan · Vulcan Value Centre", "distance": "1,8 km", "time": "6 min cu mașina", "lat": 44.4075, "lng": 26.0540 },
+      { "icon": "▶", "category": "Cinema", "name": "Cinema City Liberty Center", "distance": "1,1 km", "time": "14 min pe jos" },
+      { "icon": "✈", "category": "Aeroport", "name": "Henri Coandă (Otopeni)", "distance": "24 km", "time": "40–60 min cu mașina" }
+    ],
+    "more": [
+      { "icon": "◆", "category": "Restaurante", "name": "Pizzerie, shaormerie și restaurant cu specific românesc pe Calea Rahovei", "time": "5–12 min pe jos" },
+      { "icon": "☕", "category": "Cafenele", "name": "5 to go Liberty Center · cafenea de cartier Sălaj", "time": "3–14 min pe jos" },
+      { "icon": "€", "category": "Bănci / ATM", "name": "BCR, BRD, Raiffeisen (Liberty Center) · ATM la Lidl", "time": "4–14 min pe jos" },
+      { "icon": "⛽", "category": "Benzinării", "name": "Petrom Sălaj · OMV Calea Rahovei", "time": "700 m · 1,2 km" },
+      { "icon": "⚙", "category": "Service auto", "name": "Vulcanizare și service pe Șos. Sălaj", "time": "400–900 m" },
+      { "icon": "✝", "category": "Biserică", "name": "Biserica Sf. Nicolae – Sălaj", "time": "500 m · 6 min pe jos" },
+      { "icon": "♥", "category": "Veterinar · pet shop", "name": "Cabinet veterinar Rahova · Animax Liberty", "time": "900 m · 1,1 km" },
+      { "icon": "✉", "category": "Poștă · curierat", "name": "Oficiul Poștal 5 · easybox la Lidl", "time": "4–10 min pe jos" }
+    ]
+  },
+  "scores": [
+    { "label": "Mers pe jos", "value": 81, "note": "6 din 8 categorii esențiale sub 10 min" },
+    { "label": "Transport public", "value": 76, "note": "Tramvai + 4 linii autobuz sub 5 min; metrou la 9 min cu tramvaiul" },
+    { "label": "Familie", "value": 78, "note": "Grădiniță, școală, loc de joacă < 8 min" },
+    { "label": "Liniște", "value": 62, "note": "Stradă între blocuri; Șos. Sălaj la 240 m" },
+    { "label": "Servicii zilnice", "value": 88, "note": "Lidl, Mega Image, farmacie < 5 min" }
+  ],
+  "commute": {
+    "api": null,
+    "default": "Piața Unirii",
+    "presets": [
+      { "name": "Piața Unirii", "km": 4.6, "walk": 58, "car": [14, 22], "transit": 25, "transit_note": "tramvai 7 + metrou", "bike": 18 },
+      { "name": "Piața Victoriei", "km": 7.1, "walk": 88, "car": [22, 34], "transit": 36, "transit_note": "tramvai 7 + M2", "bike": 27 },
+      { "name": "Universitate", "km": 5.4, "walk": 66, "car": [16, 27], "transit": 30, "transit_note": "tramvai 7 + M2", "bike": 21 },
+      { "name": "AFI Cotroceni", "km": 4.2, "walk": 52, "car": [13, 20], "transit": 24, "transit_note": "autobuz 139", "bike": 16 },
+      { "name": "Pipera", "km": 13, "walk": 150, "car": [38, 58], "transit": 52, "transit_note": "tramvai 7 + M2", "bike": 55 },
+      { "name": "Politehnica", "km": 4.9, "walk": 60, "car": [15, 24], "transit": 28, "transit_note": "tramvai + M1", "bike": 19 }
+    ]
+  },
+  "costs": {
+    "monthly": {
+      "title": "Cost lunar total estimat",
+      "intro": "Chiria singură nu spune nimic. Asta e suma reală, pe sezoane.",
+      "for_whom": "pe lună, pentru 1–2 persoane",
+      "seasons": [
+        { "key": "winter", "label": "Iarnă", "items": [
+          { "label": "Chirie", "value": 450 },
+          { "label": "Întreținere", "value": 70, "approx": true },
+          { "label": "Gaz (centrală proprie)", "value": 30, "approx": true },
+          { "label": "Curent", "value": 15, "approx": true },
+          { "label": "Internet + TV", "value": 10, "approx": true }
+        ]},
+        { "key": "summer", "label": "Vară", "items": [
+          { "label": "Chirie", "value": 450 },
+          { "label": "Întreținere", "value": 36, "approx": true },
+          { "label": "Gaz (centrală proprie)", "value": 8, "approx": true },
+          { "label": "Curent", "value": 15, "approx": true },
+          { "label": "Internet + TV", "value": 10, "approx": true }
+        ]}
+      ],
+      "note": "Întreținerea e declarată de proprietar; utilitățile sunt estimări pentru 52 m² cu centrală proprie, 1–2 persoane. Se verifică pe facturile ultimelor 3 luni la vizionare."
+    },
+    "upfront": {
+      "title": "Bani necesari la intrare",
+      "items": [
+        { "label": "Prima chirie", "value": 450 },
+        { "label": "Garanție (1 chirie, returnabilă)", "value": 450 }
+      ],
+      "total_label": "Total la semnare",
+      "note": "Comisionul agenției nu e inclus; ți-l spune agentul. Garanția se returnează la predare, după regularizarea utilităților."
+    }
+  },
+  "perks": [
+    { "value": "1 lună", "label": "garanție, returnabilă la predare" },
+    { "value": "12 luni", "label": "perioadă minimă de închiriere" },
+    { "value": "2 h", "label": "timp maxim de confirmare a vizionării" }
+  ],
+  "market": {
+    "title": "Chiria față de zonă",
+    "segment": "Apartamente 2 camere mobilate, Sălaj–Rahova",
+    "range": [420, 480], "min": 380, "max": 520,
+    "comparables_count": 11, "months": 12,
+    "verdict": "Chiria cerută este în media zonei pentru un apartament mobilat și renovat.",
+    "per_sqm": 8.7, "zone_per_sqm": 8.6, "per_sqm_unit": "€/m²",
+    "kpis": [
+      { "value": "11", "label": "închirieri CLC pe 1,5 km, 12 luni" },
+      { "value": "18 zile", "label": "timp mediu până la închiriere" },
+      { "value": "+5 %", "label": "chirii față de anul trecut" }
+    ],
+    "comparables_title": "Apartamente comparabile închiriate recent",
+    "comparables": [
+      { "type": "2 cam", "area": 50, "floor": "2/4", "furnished": "Da", "price": 430, "distance": "~250 m" },
+      { "type": "2 cam", "area": 55, "floor": "7/10", "furnished": "Da", "price": 480, "distance": "~600 m" },
+      { "type": "2 cam", "area": 48, "floor": "1/4", "furnished": "Parțial", "price": 400, "distance": "~700 m" },
+      { "type": "2 cam", "area": 54, "floor": "4/8", "furnished": "Da", "price": 470, "distance": "~900 m" },
+      { "type": "2 cam", "area": 52, "floor": "3/4", "furnished": "Da", "price": 450, "distance": "~1,2 km" }
+    ],
+    "source": "Închirieri intermediate de Cautlocuinta.ro în ultimele 12 luni, anonimizate. Distanța e aproximată la 50 m."
+  },
+  "conditions": [
+    { "label": "Perioadă minimă", "value": "12 luni" },
+    { "label": "Garanție", "value": "1 chirie" },
+    { "label": "Număr maxim de persoane", "value": "2" },
+    { "label": "Animale de companie", "value": "La discuție", "tone": "warn" },
+    { "label": "Contract înregistrat la ANAF", "value": "Da", "tone": "ok" },
+    { "label": "Utilități", "value": "Separat, pe contoare proprii" },
+    { "label": "Disponibil", "value": "Imediat", "tone": "ok" }
+  ],
+  "steps": [
+    { "title": "Vizionare", "text": "Alegi 2 intervale, confirmăm în max. 2 ore și primești adresa exactă." },
+    { "title": "Rezervare", "text": "Dacă îți place, blochezi apartamentul cu garanția; nu se mai arată altcuiva." },
+    { "title": "Contract", "text": "Redactăm contractul, îl înregistrăm la ANAF, facem procesul-verbal de predare." },
+    { "title": "Mutare", "text": "Chei, citiri de contoare, contacte utile. Rămânem disponibili și după." }
+  ],
+  "faq": [
+    { "q": "Cât plătesc în total pe lună, cu tot?", "a": "Aproximativ 575 € iarna și 519 € vara: chirie 450 € + întreținere (~350 lei iarna / ~180 lei vara, declarată de proprietar) + gaz pentru centrala proprie + curent + internet. Toate utilitățile sunt pe contoare proprii.", "keywords": "total|cât pl|cat pl|întreținer|intretiner|utilit|cost" },
+    { "q": "Ce este inclus în mobilier și electrocasnice?", "a": "Canapea, masă de cafea, mobilier TV și televizor în living; pat matrimonial și dulap în dormitor; bucătărie echipată cu frigider, aragaz/cuptor, hotă și mașină de spălat rufe.", "keywords": "mobil|electro|frigider|mașin|masin" },
+    { "q": "Se acceptă animale de companie?", "a": "Proprietarul nu a exclus, dar decide de la caz la caz. Spune-ne la programarea vizionării ce animal ai și transmitem răspunsul înainte să vii.", "keywords": "animal|câine|caine|pisic" },
+    { "q": "Cât e garanția și când o primesc înapoi?", "a": "O chirie (450 €), returnabilă la predare, după regularizarea utilităților și verificarea inventarului din procesul-verbal.", "keywords": "garanț|garant|intrare|semnare" },
+    { "q": "Cum ajung cu transportul public?", "a": "Stația de tramvai Sălaj e la 3 minute pe jos; autobuzul la 4 minute. Până la Piața Unirii faci circa 25 de minute cu transportul public, la Universitate circa 30.", "keywords": "tramvai|metrou|transport|stb|autobuz" },
+    { "q": "Care e perioada minimă de închiriere?", "a": "12 luni, cu posibilitate de prelungire. Contractul se înregistrează la ANAF.", "keywords": "perioad|contract|minim|anaf" },
+    { "q": "Pot afla adresa exactă înainte de vizionare?", "a": "Adresa exactă se comunică la confirmarea vizionării, pentru protecția proprietarului. Pe pagină vezi zona, toate distanțele reale și poți calcula timpii până la orice adresă vrei.", "keywords": "strad|adres|număr|numar|bloc|scar|unde e|exact" }
+  ],
+  "agent": {
+    "name": "Ștefan Bira", "initials": "ȘB", "role": "Broker Owner · Cautlocuinta.ro",
+    "bio": "Pentru informații despre apartament, disponibilitate și condiții, îți răspunde direct, luni–sâmbătă 09:00–20:00.",
+    "phone": "0733 355 359", "phone_e164": "+40733355359", "email": "office@cautlocuinta.ro",
+    "office": "Cautlocuinta.ro · Str. Năvodari nr. 20, Sector 1, București",
+    "response_time": "2 ore"
+  },
+  "viewing_slots": ["Azi 17:00–19:00", "Mâine 10:00–12:00", "Mâine 17:00–19:00", "Sâmbătă 11:00–14:00"]
+}

@@ -1,0 +1,200 @@
+{
+  "schema_version": "1.0",
+  "id": "CLC-6012",
+  "demo": true,
+  "source": { "system": "pro.CLC", "listing_id": 6012, "updated_at": "2026-12-03T16:20:00+02:00" },
+  "transaction": "sale",
+  "status": "available",
+  "available_from": "La semnarea contractului",
+  "property_type": "Apartament",
+  "title": "Apartament 3 camere, Drumul Taberei, lângă metrou M5",
+  "headline": { "lines": ["Trei camere.", "Metroul la 4 minute."], "muted": "Acte curate, fără surprize." },
+  "summary": "Apartament de 3 camere, 75 m² utili, etaj 5 din 10, în Drumul Taberei. Bloc expertizat, fără bulină. Metroul M5 la 4 minute, Parcul Drumul Taberei la 8.",
+  "description": "Apartament de 3 camere decomandat, cu două băi, renovat în 2023 (instalații electrice și sanitare noi). Living luminos orientat sud-est, bucătărie separată cu geam și balcon închis de 5 m². Blocul are lift nou și fațadă reabilitată termic. Actele au fost verificate de agent: extras de carte funciară fără sarcini, cadastru și intabulare la zi.",
+  "description_title": ["Spațiu pentru familie,", "verificat înainte să vii."],
+  "badges": [
+    { "text": "Extras CF verificat · fără sarcini", "tone": "ok" },
+    { "text": "Renovat 2023 · instalații noi", "tone": "ok" }
+  ],
+  "hero_facts": [
+    { "b": "Metrou M5", "t": "la 4 min pe jos" },
+    { "b": "Parcul Drumul Taberei", "t": "la 8 min" },
+    { "b": "2 băi", "t": "" },
+    { "b": "preț/m²", "t": "sub media zonei" }
+  ],
+  "location": {
+    "city": "București", "sector": "Sector 6", "zone": "Drumul Taberei",
+    "lat": 44.4235, "lng": 26.0335, "privacy_radius_m": 400, "address_public": false
+  },
+  "price": {
+    "amount": 138000, "currency": "EUR", "period": null, "negotiable": true,
+    "note": "negociabil · TVA nu se aplică",
+    "history": [
+      { "date": "2026-09-14", "price": 145000, "event": "Listat" },
+      { "date": "2026-11-02", "price": 138000, "event": "Preț redus" }
+    ]
+  },
+  "specs": {
+    "rooms": 3, "bathrooms": 2, "usable_area": 75.4, "built_area": 88, "balcony_area": 5.2,
+    "layout": "Decomandat", "floor": 5, "floors_total": 10, "year_built": 1978, "furnished": "Nemobilat"
+  },
+  "highlights": [
+    { "icon": "M", "title": "Metroul M5 la 4 minute", "text": "Stația Romancierilor, pe traseu pietonal. Eroilor în 12 minute." },
+    { "icon": "✓", "title": "Acte verificate de agent", "text": "Extras CF fără sarcini, cadastru și intabulare la zi, certificat energetic clasa C." },
+    { "icon": "▦", "title": "Renovat în 2023", "text": "Instalații electrice și sanitare noi, termopane, centrală Viessmann 2021." },
+    { "icon": "◐", "title": "Bun pentru familie", "text": "Grădiniță la 5 minute, școală la 6, parc la 8 minute pe jos." }
+  ],
+  "features": [
+    { "label": "Etaj", "value": "5 din 10 · lift nou (2022)", "source": "verified" },
+    { "label": "An construcție", "value": "1978 · structură beton armat", "source": "document" },
+    { "label": "Risc seismic", "value": "Neîncadrat · fără bulină", "source": "document", "note": "conform listei PMB, verificat 11.2026" },
+    { "label": "Reabilitare termică", "value": "Da, fațadă 2019", "source": "verified" },
+    { "label": "Încălzire", "value": "Centrală proprie pe gaz (2021)", "source": "verified" },
+    { "label": "Geamuri / ușă", "value": "Termopane · ușă metalică", "source": "verified" },
+    { "label": "Băi", "value": "2 · baie cu cadă + grup sanitar cu duș", "source": "verified" },
+    { "label": "Orientare", "value": "Sud-est · living și dormitor matrimonial", "source": "verified" },
+    { "label": "Întreținere lunară", "value": "~420 lei iarna · ~250 lei vara", "source": "document", "note": "media ultimelor 12 luni, adeverință asociație" },
+    { "label": "Datorii la asociație", "value": "Niciuna", "source": "document" },
+    { "label": "Impozit anual clădire", "value": "~540 lei / an", "source": "computed" },
+    { "label": "Parcare", "value": "Loc de reședință disponibil · listă de așteptare", "source": "owner" }
+  ],
+  "energy": { "class": "C", "kwh_m2_year": 182, "certificate": true },
+  "rooms": [
+    { "id": "living", "name": "Living", "area": 22.4, "x": 22, "y": 22, "w": 200, "h": 160 },
+    { "id": "buc", "name": "Bucătărie", "area": 10.2, "x": 224, "y": 22, "w": 120, "h": 110 },
+    { "id": "d1", "name": "Dormitor 1", "area": 14.1, "x": 346, "y": 22, "w": 152, "h": 150 },
+    { "id": "d2", "name": "Dormitor 2", "area": 11.3, "x": 346, "y": 174, "w": 152, "h": 134 },
+    { "id": "hol", "name": "Hol", "area": 7.4, "x": 224, "y": 134, "w": 120, "h": 80 },
+    { "id": "baie", "name": "Baie", "area": 4.6, "x": 224, "y": 216, "w": 120, "h": 92 },
+    { "id": "gs", "name": "Grup sanitar", "area": 2.4, "x": 22, "y": 184, "w": 90, "h": 60 },
+    { "id": "dress", "name": "Dressing", "area": 3.0, "x": 114, "y": 184, "w": 108, "h": 60 },
+    { "id": "balc", "name": "Balcon", "area": 5.2, "x": 22, "y": 246, "w": 200, "h": 62, "outdoor": true }
+  ],
+  "media": {
+    "photos": [
+      { "src": "media/CLC-5127/living.jpg", "caption": "Living" },
+      { "src": "media/CLC-5127/dormitor.jpg", "caption": "Dormitor 1" },
+      { "src": "media/CLC-5127/bucatarie.jpg", "caption": "Bucătărie" },
+      { "src": "media/CLC-5127/baie.jpg", "caption": "Baie" },
+      { "src": "media/CLC-5127/hol.jpg", "caption": "Hol" }
+    ],
+    "video": null,
+    "tour_360": null
+  },
+  "poi": {
+    "essential": [
+      { "icon": "M", "category": "Metrou", "name": "Romancierilor · M5", "distance": "320 m", "time": "4 min pe jos", "lat": 44.4248, "lng": 26.0308, "metro": true },
+      { "icon": "▣", "category": "Autobuz", "name": "Stația Drumul Taberei · 105, 136, 368", "distance": "180 m", "time": "2 min pe jos", "lat": 44.4228, "lng": 26.0352 },
+      { "icon": "◉", "category": "Supermarket", "name": "Lidl Drumul Taberei", "distance": "450 m", "time": "6 min pe jos", "lat": 44.4218, "lng": 26.0290 },
+      { "icon": "◉", "category": "Supermarket", "name": "Mega Image", "distance": "210 m", "time": "3 min pe jos", "lat": 44.4242, "lng": 26.0350 },
+      { "icon": "▤", "category": "Piață agroalimentară", "name": "Piața Drumul Taberei", "distance": "700 m", "time": "9 min pe jos", "lat": 44.4262, "lng": 26.0380 },
+      { "icon": "+", "category": "Farmacie", "name": "Farmacia Tei", "distance": "150 m", "time": "2 min pe jos", "lat": 44.4230, "lng": 26.0345 },
+      { "icon": "⌂", "category": "Spital", "name": "Spitalul Militar Central", "distance": "4,8 km", "time": "15 min cu mașina" },
+      { "icon": "◐", "category": "Grădiniță", "name": "Grădinița nr. 160", "distance": "380 m", "time": "5 min pe jos", "lat": 44.4220, "lng": 26.0318 },
+      { "icon": "◑", "category": "Școală", "name": "Școala Gimnazială nr. 168", "distance": "460 m", "time": "6 min pe jos", "lat": 44.4252, "lng": 26.0360 },
+      { "icon": "❀", "category": "Parc", "name": "Parcul Drumul Taberei", "distance": "650 m", "time": "8 min pe jos", "lat": 44.4195, "lng": 26.0365 },
+      { "icon": "◧", "category": "Mall", "name": "Plaza România", "distance": "2,4 km", "time": "8 min cu mașina" },
+      { "icon": "✈", "category": "Aeroport", "name": "Henri Coandă (Otopeni)", "distance": "22 km", "time": "35–55 min cu mașina" }
+    ],
+    "more": [
+      { "icon": "◆", "category": "Restaurante", "name": "Restaurante și terase pe Bd. Drumul Taberei", "time": "3–10 min pe jos" },
+      { "icon": "€", "category": "Bănci / ATM", "name": "BCR, ING, BT pe Bd. Drumul Taberei", "time": "3–8 min pe jos" },
+      { "icon": "⛽", "category": "Benzinării", "name": "Mol · Rompetrol", "time": "1–1,5 km" },
+      { "icon": "♥", "category": "Veterinar", "name": "Cabinet veterinar de cartier", "time": "6 min pe jos" }
+    ]
+  },
+  "scores": [
+    { "label": "Mers pe jos", "value": 84, "note": "7 din 8 categorii esențiale sub 10 min" },
+    { "label": "Transport public", "value": 86, "note": "Metrou M5 la 4 min + 3 linii autobuz la 2 min" },
+    { "label": "Familie", "value": 85, "note": "Grădiniță, școală, parc < 8 min" },
+    { "label": "Liniște", "value": 70, "note": "Apartament spre interiorul cvartalului" },
+    { "label": "Servicii zilnice", "value": 90, "note": "3 supermarketuri și farmacie < 6 min" }
+  ],
+  "commute": {
+    "api": null,
+    "default": "Piața Unirii",
+    "presets": [
+      { "name": "Piața Unirii", "km": 7.2, "walk": 92, "car": [18, 32], "transit": 24, "transit_note": "M5 direct", "bike": 28 },
+      { "name": "Piața Victoriei", "km": 8.5, "walk": 108, "car": [22, 38], "transit": 30, "transit_note": "M5 + M1", "bike": 33 },
+      { "name": "Politehnica", "km": 4.1, "walk": 52, "car": [11, 18], "transit": 16, "transit_note": "M5 + M1", "bike": 16 },
+      { "name": "AFI Cotroceni", "km": 4.6, "walk": 58, "car": [12, 20], "transit": 18, "transit_note": "M5 + autobuz", "bike": 18 },
+      { "name": "Pipera", "km": 16, "walk": 200, "car": [40, 65], "transit": 48, "transit_note": "M5 + M2", "bike": 62 }
+    ]
+  },
+  "sale": {
+    "mortgage": { "down_payment_pct": 15, "rate_pct": 6.1, "years": 30, "eur_ron": 4.97, "note": "Calcul orientativ, dobândă fixă ilustrativă. Oferta reală depinde de bancă și de venituri; te putem pune în legătură cu un broker de credite partener." },
+    "acquisition_costs": [
+      { "label": "Onorariu notarial + TVA", "value": 1050, "approx": true },
+      { "label": "Intabulare ANCPI (0,15%)", "pct": 0.15 },
+      { "label": "Extras CF, certificat fiscal, alte acte", "value": 60, "approx": true }
+    ],
+    "acquisition_note": "Impozitul pe venit din vânzare îl plătește vânzătorul. Onorariul notarial este estimat după grila UNNPR și se confirmă de notar. Comisionul agenției nu e inclus; ți-l spune agentul.",
+    "owning_costs": [
+      { "label": "Întreținere (medie anuală)", "value": 67, "approx": true },
+      { "label": "Gaz (centrală proprie)", "value": 38, "approx": true },
+      { "label": "Curent", "value": 22, "approx": true },
+      { "label": "Impozit clădire (anual / 12)", "value": 9, "approx": true },
+      { "label": "Asigurare PAD + facultativă", "value": 8, "approx": true }
+    ],
+    "rental_estimate": { "monthly": 650, "range": [600, 700], "note": "Estimare din 9 închirieri CLC de 3 camere pe 1,5 km, ultimele 12 luni." }
+  },
+  "documents": [
+    { "label": "Act de proprietate (contract vânzare-cumpărare 2014)", "status": "ok" },
+    { "label": "Extras de carte funciară · fără sarcini", "status": "ok", "note": "emis 28.11.2026" },
+    { "label": "Cadastru și intabulare", "status": "ok" },
+    { "label": "Certificat de performanță energetică · clasa C", "status": "ok" },
+    { "label": "Adeverință asociație · fără datorii", "status": "ok" },
+    { "label": "Certificat fiscal", "status": "pending", "note": "se emite înainte de semnare" }
+  ],
+  "market": {
+    "title": "Prețul față de zonă",
+    "segment": "Apartamente 3 camere, Drumul Taberei, bloc 1970–1990",
+    "range": [1780, 2010], "min": 1650, "max": 2250, "value_unit": "€/m²",
+    "value": 1830,
+    "comparables_count": 14, "months": 12,
+    "verdict": "Prețul pe m² e cu ~4% sub media tranzacțiilor din zonă, după reducerea din noiembrie.",
+    "per_sqm": 1830, "zone_per_sqm": 1905, "per_sqm_unit": "€/m²",
+    "kpis": [
+      { "value": "14", "label": "vânzări pe 1,5 km, 12 luni" },
+      { "value": "47 zile", "label": "timp mediu până la vânzare" },
+      { "value": "+7 %", "label": "preț/m² față de anul trecut" }
+    ],
+    "comparables_title": "Apartamente comparabile vândute recent",
+    "comparables": [
+      { "type": "3 cam", "area": 72, "floor": "3/10", "furnished": "Renovat", "price": 139000, "distance": "~300 m" },
+      { "type": "3 cam", "area": 78, "floor": "8/10", "furnished": "Renovat", "price": 147000, "distance": "~550 m" },
+      { "type": "3 cam", "area": 70, "floor": "1/4", "furnished": "Nerenovat", "price": 119000, "distance": "~700 m" },
+      { "type": "3 cam", "area": 76, "floor": "6/10", "furnished": "Renovat", "price": 146000, "distance": "~900 m" }
+    ],
+    "source": "Tranzacții intermediate de Cautlocuinta.ro și prețuri ANCPI publice, ultimele 12 luni, anonimizate."
+  },
+  "conditions": [
+    { "label": "Preț negociabil", "value": "Da", "tone": "ok" },
+    { "label": "Acceptă credit ipotecar", "value": "Da", "tone": "ok" },
+    { "label": "Acceptă Noua Casă", "value": "Nu", "tone": "warn" },
+    { "label": "Antecontract · avans", "value": "10%" },
+    { "label": "Predare", "value": "La semnare", "tone": "ok" },
+    { "label": "Mobilier rămas", "value": "Bucătărie + dressing" }
+  ],
+  "steps": [
+    { "title": "Vizionare", "text": "Alegi 2 intervale, confirmăm în max. 2 ore și primești adresa exactă." },
+    { "title": "Ofertă și acte", "text": "Faci oferta, primești dosarul complet de acte și o verificare juridică gratuită." },
+    { "title": "Antecontract", "text": "Semnăm antecontractul la notar și blocăm prețul; te ajutăm cu creditul." },
+    { "title": "Contract și chei", "text": "Contract de vânzare-cumpărare, intabulare, proces-verbal de predare cu citiri de contoare." }
+  ],
+  "faq": [
+    { "q": "Este blocul încadrat în clasă de risc seismic?", "a": "Nu. Blocul din 1978 nu apare pe lista PMB de clădiri expertizate cu risc seismic (verificat în noiembrie 2026) și nu are bulină.", "keywords": "seism|cutremur|bulin|risc|bloc|construc" },
+    { "q": "Cât plătesc în total la cumpărare?", "a": "Pe lângă preț: onorariu notarial ~1.050 €, intabulare ~207 €, acte ~60 €. Impozitul din vânzare îl plătește vânzătorul. Comisionul agenției ți-l spune agentul, la telefon sau la vizionare.", "keywords": "taxe|notar|comision|cost|total|cât pl|cat pl" },
+    { "q": "Pot cumpăra cu credit ipotecar?", "a": "Da, proprietarul acceptă credit. La un avans de 15% și 30 de ani, rata orientativă e ~710 €/lună. Te putem pune în legătură cu un broker de credite partener.", "keywords": "credit|rat|bancă|banca|avans|ipotec" },
+    { "q": "Ce rămâne în apartament?", "a": "Rămân bucătăria (mobilier + electrocasnice încorporate) și dressingul. Restul mobilierului îl ia proprietarul.", "keywords": "mobil|rămân|raman|bucătăr|bucatar" },
+    { "q": "Pot afla adresa exactă înainte de vizionare?", "a": "Adresa exactă se comunică la confirmarea vizionării, pentru protecția proprietarului. Pe pagină vezi zona, toate distanțele reale și poți calcula timpii până la orice adresă vrei.", "keywords": "strad|adres|număr|numar|scar|unde e|exact" }
+  ],
+  "agent": {
+    "name": "Ștefan Bira", "initials": "ȘB", "role": "Broker Owner · Cautlocuinta.ro",
+    "bio": "Pentru informații despre apartament, acte și finanțare, îți răspunde direct, luni–sâmbătă 09:00–20:00.",
+    "phone": "0733 355 359", "phone_e164": "+40733355359", "email": "office@cautlocuinta.ro",
+    "office": "Cautlocuinta.ro · Str. Năvodari nr. 20, Sector 1, București",
+    "response_time": "2 ore"
+  },
+  "viewing_slots": ["Mâine 10:00–12:00", "Mâine 17:00–19:00", "Sâmbătă 11:00–14:00", "Duminică 11:00–13:00"]
+}

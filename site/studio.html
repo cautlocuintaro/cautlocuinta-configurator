@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ana Live · Asistent imobiliar · Cautlocuinta.ro</title>
+<link rel="icon" type="image/png" href="media/brand/favicon.png?v=3">
+<link rel="apple-touch-icon" href="media/brand/favicon.png?v=3">
+<meta name="description" content="Spune-i Anei ce cauți. Pagina se construiește în timp ce vorbiți: familia ta, bugetul, harta, drumurile zilnice și locuințele potrivite.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<link rel="stylesheet" href="assets/home.css?v=8">
+<link rel="stylesheet" href="assets/game.css?v=81">
+<link rel="stylesheet" href="assets/studio.css?v=17">
+</head>
+<body class="studio empty">
+<header id="hdr"><div class="pill">
+  <a href="index.html" class="logo"><i class="brandmark" role="img" aria-label="Cautlocuința.ro"></i></a>
+  <nav class="nav"><a href="index.html?cauta=sale">Caută locuință</a><a href="proprietar.html?tx=sale">Vinde sau închiriază</a><a href="studio.html" class="on">Ana Live</a><a href="index.html#contact">Contact</a></nav>
+  <button class="micbtn" id="anaBtn"><i>🎙</i><span>Vorbește cu Ana</span></button>
+</div></header>
+
+<main id="studio">
+  <div class="aurora"><i></i><i></i><i></i></div>
+  <div class="st-wrap">
+    <section class="sd-hero" id="hero">
+      <span class="sd-beta">Ana Live · asistent imobiliar</span>
+      <div class="sd-orb" id="heroOrb"><i></i><i></i><b>A</b></div>
+      <h1>Spune-i Anei ce vrei să faci.<br><span class="g">Pagina se construiește în timp ce vorbiți.</span></h1>
+      <p>Vinzi, dai în chirie, cumperi sau cauți chirie: Ana îți pune pe ecran, pe loc, tot ce contează. Cu vocea sau în scris.</p>
+      <div class="sd-int"><button data-int="vand"><i>🏷️</i><b>Vreau să vând</b><small>estimare și anunț</small></button><button data-int="inchiriez"><i>🔑</i><b>Vreau să dau în chirie</b><small>chiria corectă și anunț</small></button><button data-int="cumpar"><i>🏡</i><b>Vreau să cumpăr</b><small>locuințe potrivite și rata</small></button><button data-int="chirie"><i>📦</i><b>Caut chirie</b><small>zone, drum, chirii</small></button></div>
+      <div class="sd-cta"><button class="sd-go" id="heroGo"><span class="vwave"><i></i><i></i><i></i><i></i><i></i></span>Vorbește cu Ana</button><button class="sd-go sd-chat" id="heroChat"><i>💬</i>Scrie-i Anei</button></div>
+    </section>
+    <nav class="jr" id="journey" aria-label="Pașii tăi"></nav>
+    <div class="sd-canvas" id="canvas" aria-live="polite"></div>
+  </div>
+</main>
+
+<div class="voice" id="voice" role="dialog" aria-label="Ana, asistenta vocală">
+  <div class="va">
+    <button class="va-grab" id="vgrab" aria-label="Restrânge sau extinde"><i></i></button>
+    <div class="va-head">
+      <div class="va-ava" id="orb"><i></i><span>A</span></div>
+      <div class="va-who"><b>Ana <em>construiește live</em></b><span id="vstat">Asistenta ta</span><p class="va-mini" id="vmini"></p></div>
+      <button class="va-ic" id="vmute" aria-label="Sunet pornit sau oprit">🔊</button>
+      <button class="va-ic" id="vmin" aria-label="Restrânge">⌄</button>
+      <button class="va-ic" id="vclose" aria-label="Închide">×</button>
+    </div>
+    <div class="va-prog"><i id="vprog"></i></div>
+    <div class="va-chat" id="vchat" aria-live="polite"></div>
+    <div class="va-quick" id="vquick"></div>
+    <div class="va-in">
+      <button class="va-mic" id="vmic" aria-label="Microfon pornit sau oprit"><span class="vwave"><i></i><i></i><i></i><i></i><i></i></span><em>🎙</em></button>
+      <input id="vtxt" type="text" autocomplete="off" enterkeyhint="send" placeholder="Vorbește sau scrie-i Anei…">
+      <button class="va-send" id="vsend" aria-label="Trimite">→</button>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+<script src="assets/choose.js?v=3"></script>
+<script src="assets/ana-hub.js?v=4"></script>
+<script type="module" src="assets/ana-live.js?v=14"></script>
+<script src="assets/ana-avatar.js?v=3" defer></script>
+<script src="assets/tabbar.js?v=7" defer></script>
+<script src="assets/account.js?v=1"></script>
+</body>
+</html>

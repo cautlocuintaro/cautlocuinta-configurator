@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anunț | Cautlocuinta.ro</title>
+<link rel="icon" type="image/png" href="media/brand/favicon.png?v=3">
+<link rel="apple-touch-icon" href="media/brand/favicon.png?v=3">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<link rel="stylesheet" href="assets/listing.css?v=11">
+<script>
+  /* Legătura cu pro.CLC. Lasă null pentru modul demo (date din /data, lead-uri doar în consolă). */
+  window.CLC_CONFIG = {
+    dataUrl: id => `data/${encodeURIComponent(id)}.json`,   // ex: id => `https://api.pro.clc/public/listings/${id}`
+    leadEndpoint: null,      // ex: 'https://api.pro.clc/public/leads'
+    commuteEndpoint: null,   // ex: 'https://api.pro.clc/public/commute'
+    chatEndpoint: null,      // ex: 'https://api.pro.clc/public/listing-chat'
+    adapt: null              // ex: raw => ({ id: raw.ref, title: raw.titlu, ... }) — traduce JSON-ul pro.CLC în formatul paginii
+  };
+</script>
+</head>
+<body class="pp">
+<div id="prog"></div>
+<header><div class="pill">
+  <button class="hic hback" id="hBack" aria-label="Înapoi">‹</button>
+  <a href="index.html" class="logo"><i class="brandmark" role="img" aria-label="Cautlocuința.ro"></i></a>
+  <nav class="nav-links"><a href="index.html">Vânzare</a><a href="index.html">Închiriere</a><a href="index.html">Cum calculăm</a><a href="index.html">Pentru proprietari</a></nav>
+  <span class="hacts"><button class="hic" id="hSave" aria-label="Salvează">♡</button><button class="hic" id="hShare" aria-label="Distribuie">↗</button></span>
+  <button class="btn btn-n btn-sm hviz" data-act="modal">Vizionare <span class="ar">↗</span></button>
+</div></header>
+<main id="app"><div class="loading">Se încarcă anunțul…</div></main>
+<script src="assets/listing.js?v=7"></script>
+<script src="assets/account.js?v=1"></script>
+</body>
+</html>

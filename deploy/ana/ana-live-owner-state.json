@@ -1,0 +1,13 @@
+{
+  "tools": {
+    "actualizeaza_proprietatea": "tool_9101m9p2pe2bfg3tye2vypzx2qyf",
+    "seteaza_locatia": "tool_8201m9p2pe84f18bv0cs9q5zataw",
+    "arata_bloc": "tool_4101m9p2penvfxga24ssw3gj1khq",
+    "ascunde_bloc": "tool_3801m9p2pey0fnrvw2yx62csk1c7",
+    "stare_proprietate": "tool_0601m9p2pf3kf6yav870wt3z7p78",
+    "mergi_la_cautare": "tool_8201m9p55y25fz8ar9p0n4kgr3nk",
+    "arata_variante": "tool_7901m9p5t11pf3ks1p720tcv86wv",
+    "incheie_conversatia": "tool_1801m9qacd8de5zvyw9r352wbbzh"
+  },
+  "agentId": "agent_1001m9p2pfm9fqfrrkp9f8fm3pwc"
+}

@@ -1,0 +1,1420 @@
+{
+  "note": "Produsele recomandate sunt reale (IKEA, Dedeman, JYSK, Leroy Merlin), cu prețuri citite pe site-uri la 1 noiembrie 2026, la 1 € = 5,1 lei; se reverifică la comandă. Variantele Mobexpert au denumiri generice și prețuri orientative până la importul catalogului oficial.",
+  "currency": "EUR",
+  "rate": 5.1,
+  "updated": "2026-11-01",
+  "stores": {
+    "IKEA": "#0058a3",
+    "Dedeman": "#e8590c",
+    "JYSK": "#1f3b5a",
+    "Leroy Merlin": "#3f8f3f",
+    "Mobexpert": "#9b1c31",
+    "Meseriași": "#cdbb9f"
+  },
+  "style": {
+    "name": "Cald și luminos",
+    "tagline": "Crem, lemn de miere, accente de verde măsliniu și lumină caldă. Arată scump fără să fie.",
+    "palette": [
+      [
+        "#efe6d6",
+        "Crem"
+      ],
+      [
+        "#d9c6a5",
+        "Bej nisip"
+      ],
+      [
+        "#b98a55",
+        "Lemn de miere"
+      ],
+      [
+        "#5f6338",
+        "Verde măsliniu"
+      ],
+      [
+        "#a8844e",
+        "Alamă"
+      ],
+      [
+        "#ffffff",
+        "Alb cald"
+      ]
+    ],
+    "rules": [
+      [
+        "Lumină caldă, pe trei niveluri",
+        "Lustră, lampadar și veioze, toate cu becuri de 2700K. Lumina face cea mai mare diferență."
+      ],
+      [
+        "Draperii de la tavan la podea",
+        "Șina se montează pe tavan. Ferestrele par mai mari, iar camera pare mai înaltă."
+      ],
+      [
+        "O singură nuanță de lemn",
+        "Măsuța, masa, lampadarul și ramele în același lemn deschis. Repetiția dă impresia de design gândit."
+      ],
+      [
+        "Textură, nu imprimeuri",
+        "Tricot, catifea, in și un covor mare, moale. Bogăția vine din materiale."
+      ]
+    ]
+  },
+  "designs": [
+    {
+      "id": "cald",
+      "rooms": [
+        {
+          "room": "living",
+          "label": "Living",
+          "before": "media/props/C-living.jpg",
+          "after": "media/design/C-living-scandi.jpg?v=2"
+        },
+        {
+          "room": "dormitor",
+          "label": "Dormitor",
+          "before": "media/props/C-dormitor.jpg",
+          "after": "media/design/C-dormitor-scandi.jpg?v=2"
+        },
+        {
+          "room": "bucatarie",
+          "label": "Bucătărie",
+          "before": "media/props/C-bucatarie.jpg",
+          "after": "media/design/C-bucatarie-scandi.jpg?v=2"
+        },
+        {
+          "room": "living",
+          "label": "Living",
+          "before": "media/props/A-living.jpg",
+          "after": "media/design/A-living-scandi.jpg"
+        },
+        {
+          "room": "dormitor",
+          "label": "Dormitor",
+          "before": "media/props/A-dormitor.jpg",
+          "after": "media/design/A-dormitor-scandi.jpg"
+        },
+        {
+          "room": "bucatarie",
+          "label": "Bucătărie",
+          "before": "media/props/A-bucatarie.jpg",
+          "after": "media/design/A-bucatarie-scandi.jpg"
+        },
+        {
+          "room": "living",
+          "label": "Living",
+          "before": "media/props/B-living.jpg",
+          "after": "media/design/B-living-scandi.jpg"
+        },
+        {
+          "room": "dormitor",
+          "label": "Dormitor",
+          "before": "media/props/B-dormitor.jpg",
+          "after": "media/design/B-dormitor-scandi.jpg"
+        },
+        {
+          "room": "bucatarie",
+          "label": "Bucătărie",
+          "before": "media/props/B-bucatarie.jpg",
+          "after": "media/design/B-bucatarie-scandi.jpg"
+        }
+      ]
+    }
+  ],
+  "zones": [
+    {
+      "num": "01",
+      "room": "living",
+      "title": "Zona de zi",
+      "desc": "Canapea joasă crem, covor mare, măsuță rotundă din lemn, lumină caldă din trei surse.",
+      "items": [
+        {
+          "id": "p1",
+          "what": "Canapea",
+          "labor": false,
+          "fixed": false,
+          "decor": false,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "JYSK",
+              "name": "DALSHUSE 2,5 locuri, țesătură bej, picioare lemn",
+              "price": 294,
+              "qty": 1,
+              "url": "https://jysk.ro/sufragerie/canapele/canapea-dalshuse-25-locuri-bej",
+              "image": "https://cdn3.jysk.com/getimage/wd3.large/283921",
+              "why": "Joasă, bej cald, picioare de lemn — cea mai apropiată de randare la acest preț. Ofertă până pe 23.11.2026."
+            },
+            {
+              "tier": "eco",
+              "brand": "JYSK",
+              "name": "EGENSE, 142 cm, bej",
+              "price": 225,
+              "qty": 1,
+              "url": null,
+              "image": null,
+              "why": "Mai mică și mai ieftină; se potrivește în livinguri înguste.",
+              "demo": false
+            },
+            {
+              "tier": "lux",
+              "brand": "IKEA",
+              "name": "KIVIK 3 locuri, bej deschis",
+              "price": 362,
+              "qty": 1,
+              "url": null,
+              "image": null,
+              "why": "Silueta joasă și moale, cea mai apropiată de randare.",
+              "demo": false
+            },
+            {
+              "tier": "lux",
+              "brand": "Mobexpert",
+              "name": "Canapea 3 locuri Nordic, gri perlă",
+              "price": 843,
+              "qty": 1,
+              "url": null,
+              "image": null,
+              "why": "Stofă premium, fabricată în România.",
+              "demo": true
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "what": "Covor",
+          "labor": false,
+          "fixed": false,
+          "decor": true,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "IKEA",
+              "name": "STOENSE 170×240, alb murdar",
+              "price": 78,
+              "qty": 1,
+              "url": "https://www.ikea.com/ro/ro/p/stoense-covor-fir-scurt-alb-murdar-50425529/",
+              "image": "https://www.ikea.com/ro/ro/images/products/stoense-covor-fir-scurt-alb-murdar__0624386_pe691799_s5.jpg",
+              "why": "Mare și moale: picioarele canapelei stau pe el, ca în randare."
+            },
+            {
+              "tier": "lux",
+              "brand": "Mobexpert",
+              "name": "Covor Natura, lână și iută, 160×230",
+              "price": 331,
+              "qty": 1,
+              "url": null,
+              "image": null,
+              "why": "Lână naturală: mai cald și mai durabil.",
+              "demo": true
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "what": "Sub covor",
+          "labor": false,
+          "fixed": false,
+          "decor": true,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "IKEA",
+              "name": "STOPP FILT antiderapant",
+              "price": 8,
+              "qty": 1,
+              "url": "https://www.ikea.com/ro/ro/p/stopp-filt-protectie-antiderapanta-covor-90132261/",
+              "image": "https://www.ikea.com/ro/ro/images/products/stopp-filt-protectie-antiderapanta-covor__39410_pe097520_s5.jpg",
+              "why": "Nu alunecă pe parchet."
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "what": "Măsuță de cafea",
+          "labor": false,
+          "fixed": false,
+          "decor": false,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "IKEA",
+              "name": "BORGEBY Ø70, mesteacăn, pe picior central",
+              "price": 108,
+              "qty": 1,
+              "url": "https://www.ikea.com/ro/ro/p/borgeby-masuta-cafea-furnir-mesteacan-70389356/",
+              "image": "https://www.ikea.com/ro/ro/images/products/borgeby-masuta-cafea-furnir-mesteacan__0987623_pe817609_s5.jpg",
+              "why": "Rotundă și masivă — piesa-cheie din randare."
+            },
+            {
+              "tier": "eco",
+              "brand": "JYSK",
+              "name": "KALVEHAVE Ø70, aspect lemn",
+              "price": 30,
+              "qty": 1,
+              "url": null,
+              "image": null,
+              "why": "Aceeași formă rotundă, la o fracțiune din preț.",
+              "demo": false
+            },
+            {
+              "tier": "lux",
+              "brand": "Mobexpert",
+              "name": "Măsuță Oslo, stejar masiv Ø85",
+              "price": 233,
+              "qty": 1,
+              "url": null,
+              "image": null,
+              "why": "Lemn masiv, nu furnir.",
+              "demo": true
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "what": "Comodă TV",
+          "labor": false,
+          "fixed": false,
+          "decor": false,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "IKEA",
+              "name": "BESTÅ 180 cm, albă, uși Lappviken",
+              "price": 127,
+              "qty": 1,
+              "url": "https://www.ikea.com/ro/ro/p/besta-comoda-tv-usi-alb-lappviken-alb-s89330691/",
+              "image": "https://www.ikea.com/ro/ro/images/products/besta-comoda-tv-cu-usi-alb-lappviken-alb__0719188_pe731908_s5.jpg",
+              "why": "Lungă, joasă, fronturi plate. Ofertă până la 28.02.2027."
+            },
+            {
+              "tier": "eco",
+              "brand": "IKEA",
+              "name": "BRIMNES 180 cm, albă",
+              "price": 97,
+              "qty": 1,
+              "url": null,
+              "image": null,
+              "why": "Aceeași linie joasă, fronturi mai simple.",
+              "demo": false
+            },
+            {
+              "tier": "lux",
+              "brand": "Mobexpert",
+              "name": "Comodă TV Linea, albă mat, 180 cm",
+              "price": 274,
+              "qty": 1,
+              "url": null,
+              "image": null,
+              "why": "Fronturi mate fără mânere.",
+              "demo": true
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "what": "Lampadar",
+          "labor": false,
+          "fixed": false,
+          "decor": false,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "IKEA",
+              "name": "LAUTERS, trepied frasin, abajur textil alb",
+              "price": 68,
+              "qty": 1,
+              "url": "https://www.ikea.com/ro/ro/p/lauters-lampadar-frasin-alb-30405042/",
+              "image": "https://www.ikea.com/ro/ro/images/products/lauters-lampadar-frasin-alb__0663863_pe712536_s5.jpg",
+              "why": "Trepiedul din lemn din randare."
+            },
+            {
+              "tier": "eco",
+              "brand": "JYSK",
+              "name": "KENT, trepied lemn",
+              "price": 34,
+              "qty": 1,
+              "url": null,
+              "image": null,
+              "why": "Tot trepied de lemn, abajur mai simplu.",
+              "demo": false
+            },
+            {
+              "tier": "lux",
+              "brand": "Mobexpert",
+              "name": "Lampadar Arc, negru mat",
+              "price": 155,
+              "qty": 1,
+              "url": null,
+              "image": null,
+              "why": "Brațul arcuit luminează măsuța de sus.",
+              "demo": true
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "what": "Lustră living",
+          "labor": false,
+          "fixed": false,
+          "decor": true,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "IKEA",
+              "name": "RINGSTA / HAVSDJUP, abajur textil cilindric",
+              "price": 19,
+              "qty": 1,
+              "url": "https://www.ikea.com/ro/ro/p/ringsta-havsdjup-lustra-negru-alb-s79610121/",
+              "image": "https://www.ikea.com/ro/ro/images/products/ringsta-havsdjup-lustra-negru-alb__1448852_pe989670_s5.jpg",
+              "why": "Cilindrul textil din randare; lumină caldă, difuză."
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "what": "Perne — accent",
+          "labor": false,
+          "fixed": false,
+          "decor": true,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "IKEA",
+              "name": "ÅSVEIG, verde închis",
+              "price": 16,
+              "qty": 2,
+              "url": "https://www.ikea.com/ro/ro/p/asveig-fata-de-perna-verde-inchis-40626415/",
+              "image": "https://www.ikea.com/ro/ro/images/products/asveig-fata-de-perna-verde-inchis__1478229_pe999461_s5.jpg",
+              "why": "Accentul măsliniu."
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "what": "Pernă — bază",
+          "labor": false,
+          "fixed": false,
+          "decor": true,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "IKEA",
+              "name": "SANELA, catifea alb murdar",
+              "price": 6,
+              "qty": 1,
+              "url": "https://www.ikea.com/ro/ro/p/sanela-fata-de-perna-alb-murdar-10591120/",
+              "image": "https://www.ikea.com/ro/ro/images/products/sanela-fata-de-perna-alb-murdar__1284666_pe933074_s5.jpg",
+              "why": "Catifea = textură, nu imprimeu."
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "what": "Umplutură perne",
+          "labor": false,
+          "fixed": false,
+          "decor": true,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "IKEA",
+              "name": "INNER 50×50",
+              "price": 9,
+              "qty": 3,
+              "url": "https://www.ikea.com/ro/ro/p/inner-perna-alb-60262193/",
+              "image": "https://www.ikea.com/ro/ro/images/products/inner-perna-alb__0243163_pe382484_s5.jpg",
+              "why": null
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "what": "Pătură",
+          "labor": false,
+          "fixed": false,
+          "decor": true,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "IKEA",
+              "name": "HUMLEMOTT, tricot alb murdar",
+              "price": 20,
+              "qty": 1,
+              "url": "https://www.ikea.com/ro/ro/p/humlemott-patura-alb-murdar-00549546/",
+              "image": "https://www.ikea.com/ro/ro/images/products/humlemott-patura-alb-murdar__1147029_pe883224_s5.jpg",
+              "why": "Tricotul gros aruncat pe brațul canapelei."
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "what": "Plantă mare",
+          "labor": false,
+          "fixed": false,
+          "decor": true,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "Dedeman",
+              "name": "Măslin artificial 150 cm, în ghiveci",
+              "price": 45,
+              "qty": 1,
+              "url": "https://www.dedeman.ro/ro/copac-artificial-jwt3487-maslin-in-ghiveci-plastic-material-lemnos-verde-150-cm/p/8121201",
+              "image": "https://cdn.dedeman.ro/media/catalog/product/8/1/8121201_1_-_editeda.jpg",
+              "why": "Măslinul din randare, la o fracțiune din prețul altor magazine."
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "what": "Vază",
+          "labor": false,
+          "fixed": false,
+          "decor": true,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "IKEA",
+              "name": "PÄRLHÄGG, ceramică bej",
+              "price": 14,
+              "qty": 1,
+              "url": "https://www.ikea.com/ro/ro/p/paerlhaegg-vaza-bej-80623405/",
+              "image": "https://www.ikea.com/ro/ro/images/products/paerlhaegg-vaza-bej__1450255_pe990278_s5.jpg",
+              "why": null
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "what": "Lumânări",
+          "labor": false,
+          "fixed": false,
+          "decor": true,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "IKEA",
+              "name": "HEMSJÖ, 4 buc., natur",
+              "price": 2,
+              "qty": 1,
+              "url": "https://www.ikea.com/ro/ro/p/hemsjoe-lumanare-bloc-neparfumata-natr-70124262/",
+              "image": "https://www.ikea.com/ro/ro/images/products/hemsjoe-lumanare-bloc-neparfumata-natr__0637443_pe698308_s5.jpg",
+              "why": null
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "what": "Draperii fereastră",
+          "labor": false,
+          "fixed": false,
+          "decor": true,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "IKEA",
+              "name": "GINSTMOTT bej, 2×145×300",
+              "price": 27,
+              "qty": 1,
+              "url": "https://www.ikea.com/ro/ro/p/ginstmott-draperii-2buc-bej-rjns-40597173/",
+              "image": "https://www.ikea.com/ro/ro/images/products/ginstmott-draperii-2buc-bej-rjns__1308585_pe939896_s5.jpg",
+              "why": "Montate la tavan, până la podea — fereastra pare mai mare."
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "what": "Șină draperii",
+          "labor": false,
+          "fixed": false,
+          "decor": true,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "Leroy Merlin",
+              "name": "PVC 2 canale, 250 cm, prindere tavan",
+              "price": 6,
+              "qty": 1,
+              "url": "https://www.leroymerlin.ro/produse/sina-perdea-si-draperie-250-cm-2-canale-pvc-accesorii-incluse-alb-11357801.html",
+              "image": "https://media.adeo.com/media/4996782/media.jpg",
+              "why": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "num": "02",
+      "room": "living",
+      "title": "Colțul de masă",
+      "desc": "Masă rotundă din lemn și două scaune din catifea verde, la fereastră.",
+      "items": [
+        {
+          "id": "p17",
+          "what": "Masă",
+          "labor": false,
+          "fixed": false,
+          "decor": false,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "IKEA",
+              "name": "PINNTORP Ø85, blat lemn, picioare negre",
+              "price": 98,
+              "qty": 1,
+              "url": "https://www.ikea.com/ro/ro/p/pinntorp-masa-maro-deschis-vopsit-vopsit-negru-pin-00637835/",
+              "image": "https://www.ikea.com/ro/ro/images/products/pinntorp-masa-maro-deschis-vopsit-vopsit-negru-pin__1508782_pe1009580_s5.jpg",
+              "why": "Rotundă, pentru 2–4 persoane."
+            },
+            {
+              "tier": "lux",
+              "brand": "Mobexpert",
+              "name": "Masă Nord, rotundă, stejar Ø100",
+              "price": 292,
+              "qty": 1,
+              "url": null,
+              "image": null,
+              "why": "Pentru 4 persoane, lemn masiv.",
+              "demo": true
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "what": "Scaune",
+          "labor": false,
+          "fixed": false,
+          "decor": false,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "Dedeman",
+              "name": "BUC 206, catifea verde, metal",
+              "price": 74,
+              "qty": 2,
+              "url": "https://www.dedeman.ro/ro/scaun-bucatarie/-living-fix-buc-206-tapitat-metal-catifea-verde/p/8076267",
+              "image": "https://cdn.dedeman.ro/media/catalog/product/s/c/scaun-living-c_atifea-buc-206_-verde1.jpg",
+              "why": "Catifeaua verde dă efectul de lux din randare. Nuanța se verifică în magazin."
+            },
+            {
+              "tier": "eco",
+              "brand": "IKEA",
+              "name": "VIHALS, verde",
+              "price": 58,
+              "qty": 2,
+              "url": null,
+              "image": null,
+              "why": "Verde, dar fără catifea.",
+              "demo": false
+            },
+            {
+              "tier": "lux",
+              "brand": "Mobexpert",
+              "name": "Scaun Nord, stejar și stofă",
+              "price": 192,
+              "qty": 2,
+              "url": null,
+              "image": null,
+              "why": "Șezut tapițat, structură din stejar.",
+              "demo": true
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "what": "Lustră masă",
+          "labor": false,
+          "fixed": false,
+          "decor": true,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "JYSK",
+              "name": "KRISTOF Ø35, natur, abajur cu in",
+              "price": 11,
+              "qty": 1,
+              "url": "https://jysk.ro/pentru-casa/iluminat/lampi/lustra-kristof-o35x23cm-natur",
+              "image": "https://cdn1.jysk.com/getimage/wd3.large/180821",
+              "why": "Același abajur în toată casa = coerență."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "num": "03",
+      "room": "dormitor",
+      "title": "Dormitorul",
+      "desc": "Tăblie tapițată bej, lenjerie nisipie, veioze din lemn și un tablou deasupra patului.",
+      "items": [
+        {
+          "id": "p20",
+          "what": "Pat 160×200",
+          "labor": false,
+          "fixed": false,
+          "decor": false,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "IKEA",
+              "name": "KLEPPSTAD, alb, tăblie Vissle bej",
+              "price": 137,
+              "qty": 1,
+              "url": "https://www.ikea.com/ro/ro/p/kleppstad-cadru-pat-alb-vissle-bej-10492672/",
+              "image": "https://www.ikea.com/ro/ro/images/products/kleppstad-cadru-pat-alb-vissle-bej__1035340_pe840527_s5.jpg",
+              "why": "Tăblie tapițată bej; somiera e inclusă."
+            },
+            {
+              "tier": "lux",
+              "brand": "Mobexpert",
+              "name": "Pat Siena, stejar, 160×200",
+              "price": 645,
+              "qty": 1,
+              "url": null,
+              "image": null,
+              "why": "Pat din lemn masiv, tăblie înaltă.",
+              "demo": true
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "what": "Saltea 160×200",
+          "labor": false,
+          "fixed": false,
+          "decor": false,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "IKEA",
+              "name": "VESTERÖY, arcuri împachetate, fermă",
+              "price": 157,
+              "qty": 1,
+              "url": "https://www.ikea.com/ro/ro/p/vesteroey-saltea-cu-arcuri-impachetate-ferma-bleu-40450618/",
+              "image": "https://www.ikea.com/ro/ro/images/products/vesteroey-saltea-cu-arcuri-impachetate-ferma-bleu__1579333_pe1034433_s5.jpg",
+              "why": "Ofertă până la 28.02.2027."
+            },
+            {
+              "tier": "lux",
+              "brand": "Mobexpert",
+              "name": "Saltea Comfort Plus, 160×200",
+              "price": 488,
+              "qty": 1,
+              "url": null,
+              "image": null,
+              "why": "Strat de spumă cu memorie.",
+              "demo": true
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "what": "Lenjerie",
+          "labor": false,
+          "fixed": false,
+          "decor": true,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "JYSK",
+              "name": "INGEBORG satin, nisipiu, 200×220",
+              "price": 29,
+              "qty": 1,
+              "url": "https://jysk.ro/dormitor/lenjerii-de-pat/seturi-lenjerii-de-pat-satinate/lenjerie-pat-ingeborg-satin-200x220",
+              "image": "https://cdn2.jysk.com/getimage/wd3.large/169977",
+              "why": "Bumbac satinat. Ofertă până la 23.11.2026."
+            },
+            {
+              "tier": "lux",
+              "brand": "JYSK",
+              "name": "INGEBORG satin, 2 seturi",
+              "price": 58,
+              "qty": 2,
+              "url": null,
+              "image": null,
+              "why": "Al doilea set pentru schimb.",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "id": "p23",
+          "what": "Pilotă",
+          "labor": false,
+          "fixed": false,
+          "decor": true,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "JYSK",
+              "name": "STORFJELLET 200×220",
+              "price": 20,
+              "qty": 1,
+              "url": "https://jysk.ro/dormitor/plapumi/plapumi-cu-umplutura-din-fibre/plapuma-fibre-200x220-storfjellet-calduroasa",
+              "image": "https://cdn1.jysk.com/getimage/wd3.large/240685",
+              "why": "Aceeași mărime ca lenjeria."
+            }
+          ]
+        },
+        {
+          "id": "p24",
+          "what": "Perne de dormit",
+          "labor": false,
+          "fixed": false,
+          "decor": true,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "IKEA",
+              "name": "SKÖLDBLAD 50×60",
+              "price": 5,
+              "qty": 2,
+              "url": "https://www.ikea.com/ro/ro/p/skoeldblad-perna-80424236/",
+              "image": "https://www.ikea.com/ro/ro/images/products/skoeldblad-perna__0658725_pe710380_s5.jpg",
+              "why": null
+            }
+          ]
+        },
+        {
+          "id": "p25",
+          "what": "Veioze",
+          "labor": false,
+          "fixed": false,
+          "decor": true,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "IKEA",
+              "name": "STORSEGEL, frasin + abajur alb",
+              "price": 20,
+              "qty": 2,
+              "url": "https://www.ikea.com/ro/ro/p/storsegel-veioza-frasin-alb-60573538/",
+              "image": "https://www.ikea.com/ro/ro/images/products/storsegel-veioza-frasin-alb__1285773_pe933400_s5.jpg",
+              "why": "Același lemn ca lampadarul."
+            }
+          ]
+        },
+        {
+          "id": "p26",
+          "what": "Tablou",
+          "labor": false,
+          "fixed": false,
+          "decor": true,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "IKEA",
+              "name": "RÖDALM ramă 50×70, aspect stejar",
+              "price": 18,
+              "qty": 1,
+              "url": "https://www.ikea.com/ro/ro/p/roedalm-rama-aspect-stejar-60566401/",
+              "image": "https://www.ikea.com/ro/ro/images/products/roedalm-rama-aspect-stejar__1279762_pe931531_s5.jpg",
+              "why": "Deasupra patului, ca în randare."
+            }
+          ]
+        },
+        {
+          "id": "p27",
+          "what": "Lustră dormitor",
+          "labor": false,
+          "fixed": false,
+          "decor": true,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "JYSK",
+              "name": "KRISTOF Ø35, natur",
+              "price": 11,
+              "qty": 1,
+              "url": "https://jysk.ro/pentru-casa/iluminat/lampi/lustra-kristof-o35x23cm-natur",
+              "image": "https://cdn1.jysk.com/getimage/wd3.large/180821",
+              "why": null
+            }
+          ]
+        },
+        {
+          "id": "p28",
+          "what": "Dulap",
+          "labor": false,
+          "fixed": false,
+          "decor": false,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "IKEA",
+              "name": "VIHALS 200 cm, alb, cu ușă-oglindă",
+              "price": 382,
+              "qty": 1,
+              "url": "https://www.ikea.com/ro/ro/p/vihals-combinatie-dulap-alb-oglinda-s59442195/",
+              "image": "https://www.ikea.com/ro/ro/images/products/vihals-combinatie-dulap-alb-oglinda__1070906_pe854807_s5.jpg",
+              "why": "În dreapta intrării. Oglinda dublează lumina camerei."
+            },
+            {
+              "tier": "lux",
+              "brand": "IKEA",
+              "name": "PAX cu uși glisante, până la tavan",
+              "price": 474,
+              "qty": 1,
+              "url": null,
+              "image": null,
+              "why": "Folosește toată înălțimea camerei.",
+              "demo": false
+            },
+            {
+              "tier": "lux",
+              "brand": "Mobexpert",
+              "name": "Dulap Linea 2 uși, alb mat",
+              "price": 527,
+              "qty": 1,
+              "url": null,
+              "image": null,
+              "why": "Fronturi mate, balamale cu închidere lentă.",
+              "demo": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "num": "04",
+      "room": "garsoniera",
+      "title": "Separatorul din lamele",
+      "desc": "Piesa arhitecturală a casei: lamele din lemn masiv de la podea la tavan, cu draperie pentru intimitate.",
+      "items": [
+        {
+          "id": "p29",
+          "what": "Lamele",
+          "labor": false,
+          "fixed": false,
+          "decor": false,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "Leroy Merlin",
+              "name": "Element riflaj fag masiv, uleiat, 2,8 m",
+              "price": 191,
+              "qty": 15,
+              "url": "https://www.leroymerlin.ro/produse/element-riflaj-uleiat-lemn-fag-2800-x-60-x-28-mm-12176003.html",
+              "image": "https://media.adeo.com/media/5124396/media.jpg",
+              "why": "Lemn adevărat, deja uleiat, culoare de miere. Se taie la înălțimea camerei (2,65 m)."
+            }
+          ]
+        },
+        {
+          "id": "p30",
+          "what": "Prindere sus/jos",
+          "labor": false,
+          "fixed": false,
+          "decor": false,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "Dedeman",
+              "name": "Riglă molid rindeluită 2 m",
+              "price": 10,
+              "qty": 2,
+              "url": "https://www.dedeman.ro/ro/rigla-rindeluita-lemn-molid-a/b-2000-x-70-x-42-mm/p/6022294",
+              "image": "https://cdn.dedeman.ro/media/catalog/product/6/0/6022294.jpg",
+              "why": "Pe ele se prind lamelele, la tavan și la podea."
+            }
+          ]
+        },
+        {
+          "id": "p31",
+          "what": "Draperie intimitate",
+          "labor": false,
+          "fixed": false,
+          "decor": false,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "IKEA",
+              "name": "GINSTMOTT bej, spre baie",
+              "price": 27,
+              "qty": 1,
+              "url": "https://www.ikea.com/ro/ro/p/ginstmott-draperii-2buc-bej-rjns-40597173/",
+              "image": "https://www.ikea.com/ro/ro/images/products/ginstmott-draperii-2buc-bej-rjns__1308585_pe939896_s5.jpg",
+              "why": "Se trage seara; ziua rămâne deschis."
+            }
+          ]
+        },
+        {
+          "id": "p32",
+          "what": "Șină draperie",
+          "labor": false,
+          "fixed": false,
+          "decor": false,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "Leroy Merlin",
+              "name": "PVC 2 canale, 250 cm",
+              "price": 6,
+              "qty": 1,
+              "url": "https://www.leroymerlin.ro/produse/sina-perdea-si-draperie-250-cm-2-canale-pvc-accesorii-incluse-alb-11357801.html",
+              "image": "https://media.adeo.com/media/4996782/media.jpg",
+              "why": null
+            }
+          ]
+        },
+        {
+          "id": "p33",
+          "what": "Montaj separator",
+          "labor": true,
+          "fixed": false,
+          "decor": false,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "Meseriași",
+              "name": "tâmplar / montator (estimare)",
+              "price": 49,
+              "qty": 1,
+              "url": null,
+              "image": null,
+              "why": "Estimare — se cere ofertă."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "num": "05",
+      "room": "bucatarie",
+      "title": "Bucătăria",
+      "desc": "Fronturi albe plate, blat de lemn, mânere de alamă, LED cald sub corpuri, electrocasnice negre.",
+      "items": [
+        {
+          "id": "p34",
+          "what": "Bucătărie",
+          "labor": false,
+          "fixed": true,
+          "decor": false,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "IKEA",
+              "name": "KNOXHULT de colț, albă, blat aspect stejar",
+              "price": 398,
+              "qty": 1,
+              "url": "https://www.ikea.com/ro/ro/p/knoxhult-bucatarie-colt-alb-s09581419/",
+              "image": "https://www.ikea.com/ro/ro/images/products/knoxhult-bucatarie-colt-alb__1399339_pe968339_s5.jpg",
+              "why": "Fronturi albe plate + blat de lemn = exact bucătăria din randare."
+            }
+          ]
+        },
+        {
+          "id": "p35",
+          "what": "Mânere",
+          "labor": false,
+          "fixed": true,
+          "decor": false,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "IKEA",
+              "name": "KALERUM, alamă, 2 buc.",
+              "price": 39,
+              "qty": 5,
+              "url": "https://www.ikea.com/ro/ro/p/kalerum-maner-alama-40596550/",
+              "image": "https://www.ikea.com/ro/ro/images/products/kalerum-maner-alama__1370981_pe958920_s5.jpg",
+              "why": "Detaliul de alamă care ridică o bucătărie ieftină."
+            }
+          ]
+        },
+        {
+          "id": "p36",
+          "what": "Plită",
+          "labor": false,
+          "fixed": true,
+          "decor": false,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "Dedeman",
+              "name": "Samus inducție, 4 zone, sticlă neagră",
+              "price": 145,
+              "qty": 1,
+              "url": "https://www.dedeman.ro/ro/plita-cu-inductie-incorporabila-samus-psi-64bg8-4-zone-de-gatit-panou-touch-control-9-trepte-putere-timer-digital-negru/p/3042262",
+              "image": "https://cdn.dedeman.ro/media/catalog/product/3/0/3042262_1.jpg",
+              "why": "Inducție = senzație de premium, ușor de curățat."
+            },
+            {
+              "tier": "eco",
+              "brand": "Dedeman",
+              "name": "Plită vitroceramică, 4 zone",
+              "price": 112,
+              "qty": 1,
+              "url": null,
+              "image": null,
+              "why": "Mai ieftină; se încălzește mai încet.",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "id": "p37",
+          "what": "Cuptor",
+          "labor": false,
+          "fixed": true,
+          "decor": false,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "Dedeman",
+              "name": "Samus încorporabil 62 L, negru",
+              "price": 131,
+              "qty": 1,
+              "url": "https://www.dedeman.ro/ro/cuptor-electric-incorporabil-samus-sc620g4b-clasa-a-62-litri-4-functii-grill-iluminare-interioara-2200-w-negru/p/3052657",
+              "image": "https://cdn.dedeman.ro/media/catalog/product/3/0/3052657.jpg",
+              "why": null
+            }
+          ]
+        },
+        {
+          "id": "p38",
+          "what": "Hotă",
+          "labor": false,
+          "fixed": true,
+          "decor": false,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "Dedeman",
+              "name": "Samus telescopică 60 cm, neagră",
+              "price": 57,
+              "qty": 1,
+              "url": "https://www.dedeman.ro/ro/hota-incorporabila-telescopica-samus-hs6030tb-300-mc/h-1-motor-67-w-latime-60-cm-negru/p/3036528",
+              "image": "https://cdn.dedeman.ro/media/catalog/product/3/0/3036528_1.jpg",
+              "why": "Ascunsă într-un corp suspendat de 60 cm; filtru de cărbune pentru recirculare."
+            }
+          ]
+        },
+        {
+          "id": "p39",
+          "what": "Combină frigorifică",
+          "labor": false,
+          "fixed": true,
+          "decor": false,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "Dedeman",
+              "name": "Samus No Frost 253 L, albă",
+              "price": 265,
+              "qty": 1,
+              "url": "https://www.dedeman.ro/ro/combina-frigorifica-samus-scw357nfe-253-litri-full-no-frost-clasa-e-inaltime-180-cm-termostat-reglabil-usi-reversibile-lumina-interioara-tip-led-picioare-reglabile-alb/p/3052588",
+              "image": "https://cdn.dedeman.ro/media/catalog/product/3/0/3052588.jpg",
+              "why": "Albă, ca fronturile; fără gheață de curățat."
+            }
+          ]
+        },
+        {
+          "id": "p40",
+          "what": "Chiuvetă",
+          "labor": false,
+          "fixed": true,
+          "decor": false,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "IKEA",
+              "name": "FYNDIG inox",
+              "price": 47,
+              "qty": 1,
+              "url": "https://www.ikea.com/ro/ro/p/fyndig-chiuveta-incorporata-1-cuva-inox-s59158003/",
+              "image": "https://www.ikea.com/ro/ro/images/products/fyndig-chiuveta-incorporata-1-cuva-inox__0754464_pe747928_s5.jpg",
+              "why": null
+            },
+            {
+              "tier": "lux",
+              "brand": "Leroy Merlin",
+              "name": "Chiuvetă compozit bej, cu baterie (Hunter)",
+              "price": 94,
+              "qty": 1,
+              "url": null,
+              "image": null,
+              "why": "Bej cald, în ton cu blatul de lemn.",
+              "demo": false
+            }
+          ]
+        },
+        {
+          "id": "p41",
+          "what": "Baterie",
+          "labor": false,
+          "fixed": true,
+          "decor": false,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "Leroy Merlin",
+              "name": "Selva, neagră mată",
+              "price": 31,
+              "qty": 1,
+              "url": "https://www.leroymerlin.ro/produse/baterie-bucatarie-selva-monocomanda-negru-12238471.html",
+              "image": "https://media.adeo.com/media/5735795/media.jpg",
+              "why": "Bateria neagră face chiuveta simplă să arate scump."
+            }
+          ]
+        },
+        {
+          "id": "p42",
+          "what": "LED sub corpuri",
+          "labor": false,
+          "fixed": true,
+          "decor": false,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "Leroy Merlin",
+              "name": "Kit Cutflexi COB 3000K, 5 m",
+              "price": 35,
+              "qty": 1,
+              "url": "https://www.leroymerlin.ro/produse/kit-banda-led-cutflexi-5m-1000-lm-m-cob-lumina-calda-12024012.html",
+              "image": "https://media.adeo.com/media/5098547/media.jpg",
+              "why": "Linia caldă de lumină de sub dulapuri din randare."
+            }
+          ]
+        },
+        {
+          "id": "p43",
+          "what": "Profil LED",
+          "labor": false,
+          "fixed": true,
+          "decor": false,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "Leroy Merlin",
+              "name": "Polux negru cu difuzor, 2 m",
+              "price": 10,
+              "qty": 2,
+              "url": "https://www.leroymerlin.ro/produse/profil-suprafata-led-2m-negru-polux-11784612.html",
+              "image": "https://media.adeo.com/media/5049165/media.jpg",
+              "why": "Lumina iese uniformă, fără puncte."
+            }
+          ]
+        },
+        {
+          "id": "p44",
+          "what": "Covor bucătărie",
+          "labor": false,
+          "fixed": false,
+          "decor": true,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "IKEA",
+              "name": "MORUM 80×200, bej",
+              "price": 25,
+              "qty": 1,
+              "url": "https://www.ikea.com/ro/ro/p/morum-covor-tesatura-plata-int-ext-bej-80624160/",
+              "image": "https://www.ikea.com/ro/ro/images/products/morum-covor-tesatura-plata-int-ext-bej__1482763_pe1001128_s5.jpg",
+              "why": "Se spală ușor."
+            }
+          ]
+        },
+        {
+          "id": "p45",
+          "what": "Mașină de spălat",
+          "labor": false,
+          "fixed": true,
+          "decor": false,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "Dedeman",
+              "name": "Samus 8 kg, 1400 rpm, adâncime 47 cm",
+              "price": 284,
+              "qty": 1,
+              "url": "https://www.dedeman.ro/ro/masina-de-spalat-rufe-frontala-samus-wsndi-8146-8-kg-1400-rpm-clasa-a-adancime-47-cm-motor-inverter-auto-echilibrare-tambur-curatare-tambur-pornire-intarziata-blocare-acces-copii-control-antispuma-alb/p/3057717",
+              "image": "https://cdn.dedeman.ro/media/catalog/product/3/0/3057717.jpg",
+              "why": "Îngustă — încape mai ușor în nișă."
+            }
+          ]
+        },
+        {
+          "id": "p46",
+          "what": "Montaj bucătărie și racorduri",
+          "labor": true,
+          "fixed": true,
+          "decor": false,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "Meseriași",
+              "name": "meseriaș (estimare)",
+              "price": 196,
+              "qty": 1,
+              "url": null,
+              "image": null,
+              "why": "Estimare — se cere ofertă."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "num": "06",
+      "room": "hol",
+      "title": "Hol, lumini și finisaje",
+      "desc": "Oglinda, cârligele și lumina caldă 2700K care leagă totul.",
+      "items": [
+        {
+          "id": "p47",
+          "what": "Oglindă",
+          "labor": false,
+          "fixed": false,
+          "decor": true,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "IKEA",
+              "name": "LINDBYN Ø50, ramă neagră",
+              "price": 29,
+              "qty": 1,
+              "url": "https://www.ikea.com/ro/ro/p/lindbyn-oglinda-negru-70590448/",
+              "image": "https://www.ikea.com/ro/ro/images/products/lindbyn-oglinda-negru__1314762_pe940239_s5.jpg",
+              "why": "Rama neagră face legătura cu ferestrele antracit."
+            }
+          ]
+        },
+        {
+          "id": "p48",
+          "what": "Cârlige",
+          "labor": false,
+          "fixed": false,
+          "decor": true,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "IKEA",
+              "name": "HULTARP, alamă lustruită, 2 buc.",
+              "price": 7,
+              "qty": 2,
+              "url": "https://www.ikea.com/ro/ro/p/hultarp-carlig-lustruit-alama-90448840/",
+              "image": "https://www.ikea.com/ro/ro/images/products/hultarp-carlig-lustruit-alama__0941589_pe795583_s5.jpg",
+              "why": null
+            }
+          ]
+        },
+        {
+          "id": "p49",
+          "what": "Lustră hol",
+          "labor": false,
+          "fixed": false,
+          "decor": true,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "JYSK",
+              "name": "KRISTOF Ø35, natur",
+              "price": 11,
+              "qty": 1,
+              "url": "https://jysk.ro/pentru-casa/iluminat/lampi/lustra-kristof-o35x23cm-natur",
+              "image": "https://cdn1.jysk.com/getimage/wd3.large/180821",
+              "why": null
+            }
+          ]
+        },
+        {
+          "id": "p50",
+          "what": "Becuri",
+          "labor": false,
+          "fixed": false,
+          "decor": true,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "Leroy Merlin",
+              "name": "Philips E27, 2700K, 806 lm, 2 buc.",
+              "price": 11,
+              "qty": 4,
+              "url": "https://www.leroymerlin.ro/produse/bec-led-philips-e27-8-w-alb-cald-2700k-806-lm-tip-clasic-mat-2-bucati-12153834.html",
+              "image": "https://media.adeo.com/media/5121244/media.jpg",
+              "why": "Lumină caldă 2700K peste tot — cel mai ieftin truc de lux."
+            }
+          ]
+        },
+        {
+          "id": "p51",
+          "what": "Electrician",
+          "labor": true,
+          "fixed": false,
+          "decor": false,
+          "opts": [
+            {
+              "tier": "rec",
+              "brand": "Meseriași",
+              "name": "corpuri de iluminat, LED, prize (estimare)",
+              "price": 98,
+              "qty": 1,
+              "url": null,
+              "image": null,
+              "why": "Estimare — se cere ofertă."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "works": {
+    "de-renovat": [
+      [
+        "Demontări și debarasare",
+        90
+      ],
+      [
+        "Instalații electrice noi",
+        260
+      ],
+      [
+        "Instalații sanitare",
+        180
+      ],
+      [
+        "Tencuieli, glet, zugrăveli",
+        320
+      ],
+      [
+        "Parchet laminat cu montaj",
+        190
+      ],
+      [
+        "Gresie și faianță baie și bucătărie",
+        260
+      ],
+      [
+        "Uși interioare",
+        150
+      ],
+      [
+        "Baie: obiecte sanitare",
+        140
+      ]
+    ],
+    "renovat": [
+      [
+        "Zugrăveli de împrospătare",
+        90
+      ],
+      [
+        "Mici reparații",
+        40
+      ]
+    ],
+    "mobilat": [
+      [
+        "Curățenie generală și mici reparații",
+        25
+      ]
+    ],
+    "nou": [
+      [
+        "Montaj corpuri de iluminat și accesorii",
+        30
+      ]
+    ]
+  }
+}

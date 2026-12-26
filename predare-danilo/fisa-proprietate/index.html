@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fișa proprietății · Cautlocuinta.ro</title>
+<meta name="claude:search" content="Fișa completă a unei proprietăți imobiliare din București: galerie foto, preț și istoric, plan pe camere, clădire și risc seismic, încălzire, împrejurimi, costuri și randament, plus contact pe WhatsApp. Se alege proprietatea dintr-o listă. Seamănă cu pagina de anunț a unui portal imobiliar.">
+<link rel="icon" type="image/png" href="media/brand/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<link rel="stylesheet" href="assets/home.css">
+<link rel="stylesheet" href="assets/game.css">
+<link rel="stylesheet" href="assets/fisa.css">
+</head>
+<body>
+<aside class="sheet" id="sheet" aria-label="Fișa locuinței"></aside>
+<div class="lb" id="lb" role="dialog" aria-label="Fotografii">
+  <div class="lb-top"><span class="lb-c" id="lbCount"></span><span class="lb-r" id="lbRoom"></span><button id="lbGrid" aria-label="Toate fotografiile">▦ Toate</button><button id="lbX" aria-label="Închide">×</button></div>
+  <button class="lb-nav prev" id="lbPrev" aria-label="Anterioara">‹</button>
+  <div class="lb-stage" id="lbStage"><img id="lbImg" alt=""></div>
+  <button class="lb-nav next" id="lbNext" aria-label="Următoarea">›</button>
+  <div class="lb-strip" id="lbStrip"></div>
+  <div class="lb-grid" id="lbGridV"></div>
+</div>
+<div class="toast" id="toast"></div>
+<script src="assets/fisa.js"></script>
+</body>
+</html>

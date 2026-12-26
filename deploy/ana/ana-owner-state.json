@@ -1,0 +1,10 @@
+{
+  "tools": {
+    "completeaza_anunt": "tool_6701m9gp1ybhecgvgzs7pswrx3qz",
+    "seteaza_locatia": "tool_5101m9gp1yjtf89ra06b2vjw4b9x",
+    "stare_anunt": "tool_9201m9gp1yraen6vrz9qh4kxnebq",
+    "arata_estimarea": "tool_7701m9gp1yy0f17twfnfx5m7rmtf",
+    "finalizeaza": "tool_1401m9gp1z3pe52rvhf6530h28th"
+  },
+  "agentId": "agent_5701m9gp1zbferfbtcrfva9yr0sr"
+}

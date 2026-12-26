@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portofoliu: locuințe de vânzare și de închiriat în București | Cautlocuinta.ro</title>
+<meta name="description" content="Toate locuințele din portofoliul Cautlocuinta.ro: apartamente, garsoniere și case de vânzare sau de închiriat în București, cu prețuri, istoric de preț și fișă completă.">
+<link rel="icon" type="image/png" href="media/brand/favicon.png?v=3">
+<link rel="apple-touch-icon" href="media/brand/favicon.png?v=3">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/listing.css?v=11">
+<link rel="stylesheet" href="assets/portof.css?v=2">
+</head>
+<body class="pp">
+<header><div class="pill">
+  <a class="hic hback" href="index.html" aria-label="Înapoi">‹</a>
+  <a href="index.html" class="logo"><i class="brandmark" role="img" aria-label="Cautlocuința.ro"></i></a>
+  <nav class="nav-links"><a href="index.html#game">Caută locuință</a><a href="portofoliu.html" aria-current="page">Portofoliu</a><a href="proprietar.html">Vinde sau închiriază</a><a href="studio.html">Ana Live</a></nav>
+  <a class="btn btn-n btn-sm" href="index.html?cauta=sale#game">Găsește-ți locuința <span class="ar">↗</span></a>
+</div></header>
+
+<main class="pf-page" id="pfPage"><div class="wrap">
+  <section class="pf-hero">
+    <div>
+      <span class="eyebrow">Portofoliul Cautlocuinta.ro</span>
+      <h1>Toate locuințele noastre. <span class="g">Într-un singur loc.</span></h1>
+      <p>Apartamente, garsoniere și case de vânzare sau de închiriat în București. Fiecare are fișă completă: istoric de preț, risc seismic, costuri pe lună și distanțe reale.</p>
+    </div>
+    <div class="pf-hcta"><a class="btn btn-n" href="index.html?cauta=sale#game">Vezi doar ce ți se potrivește <span class="ar">↗</span></a><a class="btn btn-o" href="studio.html">🎙 Spune-i Anei ce cauți</a></div>
+  </section>
+
+  <div class="pf-filters" role="group" aria-label="Filtre">
+    <div class="pf-seg" id="fTx"><button data-v="all">Toate</button><button data-v="sale">De vânzare</button><button data-v="rent">De închiriat</button></div>
+    <span class="pf-sep"></span>
+    <div class="pf-seg" id="fType"><button data-v="all">Orice tip</button><button data-v="apartament">Apartament</button><button data-v="garsoniera">Garsonieră</button><button data-v="casa">Casă</button></div>
+    <span class="pf-sep"></span>
+    <div class="pf-seg" id="fRooms"><button data-v="all">Oricâte camere</button><button data-v="1">1</button><button data-v="2">2</button><button data-v="3">3</button><button data-v="4">4+</button></div>
+    <select id="fSec" aria-label="Sector"><option value="all">Toate sectoarele</option><option value="1">Sector 1</option><option value="2">Sector 2</option><option value="3">Sector 3</option><option value="4">Sector 4</option><option value="5">Sector 5</option><option value="6">Sector 6</option></select>
+    <button class="pf-reset" id="fReset" hidden>Șterge filtrele</button>
+    <select id="fSort" class="pf-sort" aria-label="Ordonează"><option value="rec">Cele mai noi</option><option value="up">Preț crescător</option><option value="down">Preț descrescător</option><option value="drop">Cele mai mari scăderi de preț</option><option value="area">Cele mai mari</option></select>
+  </div>
+  <p class="pf-n" id="pfN" aria-live="polite"></p>
+  <div class="pf-grid" id="pfGrid"></div>
+  <div class="pf-load"><button class="btn btn-o" id="pfMore" hidden>Arată mai multe</button></div>
+
+  <section class="pf-int" aria-label="Ce vrei să faci?">
+    <h2>Ce vrei să faci <span class="g">mai departe?</span></h2>
+    <div class="pf-ig">
+      <a class="pf-ic" href="index.html?cauta=sale#game"><span class="k">Caut o locuință</span><b>Cumpăr</b><small>Configurează căutarea în 2 minute și vezi doar locuințele potrivite pentru familia ta.</small><i>→</i></a>
+      <a class="pf-ic" href="index.html?cauta=rent#game"><span class="k">Caut o locuință</span><b>Caut chirie</b><small>Spune-ne cu cine te muți și unde lucrezi; îți arătăm chiriile cu drum scurt.</small><i>→</i></a>
+      <a class="pf-ic" href="proprietar.html?tx=sale"><span class="k">Am o proprietate</span><b>Vând</b><small>Afli cât valorează și o vindem pentru tine, cu fișă completă ca cele de mai sus.</small><i>→</i></a>
+      <a class="pf-ic" href="proprietar.html?tx=rent"><span class="k">Am o proprietate</span><b>Închiriez</b><small>Găsim chiriași verificați pentru locuința ta.</small><i>→</i></a>
+    </div>
+  </section>
+</div></main>
+<script src="assets/portof.js?v=3"></script>
+<script src="assets/account.js?v=1"></script>
+<script src="assets/tabbar.js?v=7" defer></script>
+</body>
+</html>

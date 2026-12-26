@@ -1,0 +1,16 @@
+# Secrete: nu se urcă niciodată
+deploy/ana/elevenlabs-key.txt
+*.key
+.env*
+
+# Cache și fișiere de sistem
+.DS_Store
+.wrangler/
+node_modules/
+
+# Arhive și copii generate
+*.zip
+arhiva/
+pentru-pro/
+deploy/configurator/
+deploy/worker/public/

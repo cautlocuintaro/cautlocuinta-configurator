@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vinde sau închiriază prin Cautlocuinta.ro</title>
+<link rel="icon" type="image/png" href="media/brand/favicon.png?v=3">
+<link rel="apple-touch-icon" href="media/brand/favicon.png?v=3">
+<meta name="description" content="Pune-ți locuința la vânzare sau în chirie în câteva minute. Afli pe loc cât valorează, câți cumpărători caută ceva ca ea și cât durează să o vinzi.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<link rel="stylesheet" href="assets/home.css?v=8">
+<link rel="stylesheet" href="assets/game.css?v=81">
+<link rel="stylesheet" href="assets/owner.css?v=9">
+</head>
+<body class="owner">
+<header id="hdr"><div class="pill">
+  <a href="index.html" class="logo"><i class="brandmark" role="img" aria-label="Cautlocuința.ro"></i></a>
+  <nav class="nav"><a href="index.html?cauta=sale">Caută locuință</a><a href="proprietar.html?tx=sale" class="on">Vinde sau închiriază</a><a href="#contact">Contact</a></nav>
+  <div class="hbtns"><button class="micbtn ghost" id="agentBtn"><i>☎</i><span>Vorbește cu un agent</span></button><button class="micbtn" id="anaBtn"><i>🎙</i><span>Vorbește cu Ana</span></button></div>
+</div></header>
+
+<section id="own">
+  <div class="aurora"><i></i><i></i><i></i></div>
+  <div class="g-wrap">
+    <div class="g-top">
+      <div class="levels" id="levels"></div>
+      <div class="g-actions"><span class="countpill"><span class="dot"></span><b id="buyN">0</b><span id="buyW">cumpărători caută ceva ca a ta</span></span></div>
+    </div>
+    <div class="g-stage">
+      <div class="g-panel"><div class="g-step" id="ostep"></div></div>
+      <div class="o-side" id="oside">
+        <div class="o-prev" id="oprev"></div>
+        <div class="o-mapwrap" id="omapwrap"><div id="omap"></div><div class="o-maphelp" id="omaphelp">Trage pinul exact pe clădire</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="ct" id="contact"><div class="wrap">
+  <div class="ct-in">
+    <div class="ct-l"><span class="ct-k">Contact</span><h2>Vorbește cu un om, <span>nu cu un formular.</span></h2><p>Agenții Cautlocuința îți răspund luni–sâmbătă, 09:00–20:00. De obicei în mai puțin de 2 ore.</p>
+      <div class="ct-btns"><a class="ct-b ct-call" href="tel:+40733355359"><i>✆</i><span><small>Sună-ne</small>0733 355 359</span></a><a class="ct-b ct-wa" href="https://wa.me/40733355359?text=Bun%C4%83%2C%20v%C4%83%20scriu%20de%20pe%20Cautlocuinta.ro" target="_blank" rel="noopener"><i>✉</i><span><small>Scrie-ne pe</small>WhatsApp</span></a></div></div>
+    <div class="ct-r">
+      <div class="ct-row"><i>✆</i><div><small>Telefon</small><a href="tel:+40733355359">0733 355 359</a></div></div>
+      <div class="ct-row"><i>@</i><div><small>Email</small><a href="mailto:office@cautlocuinta.ro">office@cautlocuinta.ro</a></div></div>
+      <div class="ct-row"><i>⌂</i><div><small>Birou</small><span>Str. Năvodari nr. 20, Sector 1, București</span></div></div>
+      <div class="ct-row"><i>◷</i><div><small>Program</small><span>Luni–sâmbătă, 09:00–20:00</span></div></div>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <p style="font-size:12px">© 2026 Freim Estate SRL · Versiune demo: estimările de preț se bazează pe anunțurile demo din platformă și sunt orientative. Datele din formular nu sunt trimise nicăieri în această versiune. Hartă © OpenStreetMap.</p>
+</div></footer>
+<div class="voice" id="voice" role="dialog" aria-label="Ana, asistenta vocală">
+  <div class="va">
+    <button class="va-grab" id="vgrab" aria-label="Restrânge sau extinde"><i></i></button>
+    <div class="va-head">
+      <div class="va-ava" id="orb"><i></i><span>A</span></div>
+      <div class="va-who"><b>Ana <em>face anunțul live</em></b><span id="vstat">Asistenta ta</span><p class="va-mini" id="vmini"></p></div>
+      <button class="va-ic" id="vmute" aria-label="Sunet pornit sau oprit">🔊</button>
+      <button class="va-ic" id="vmin" aria-label="Restrânge">⌄</button>
+      <button class="va-ic" id="vclose" aria-label="Închide">×</button>
+    </div>
+    <div class="va-prog"><i id="vprog"></i></div>
+    <div class="va-chat" id="vchat" aria-live="polite"></div>
+    <div class="va-quick" id="vquick"></div>
+    <div class="va-in">
+      <button class="va-mic" id="vmic" aria-label="Microfon pornit sau oprit"><span class="vwave"><i></i><i></i><i></i><i></i><i></i></span><em>🎙</em></button>
+      <input id="vtxt" type="text" autocomplete="off" enterkeyhint="send" placeholder="Vorbește sau scrie-i Anei…">
+      <button class="va-send" id="vsend" aria-label="Trimite">→</button>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+<script src="assets/choose.js?v=3"></script>
+<script src="assets/owner.js?v=15"></script>
+<script type="module" src="assets/ana-live.js?v=14"></script>
+<script src="assets/ana-avatar.js?v=3" defer></script>
+<script src="assets/tabbar.js?v=7" defer></script>
+<script src="assets/account.js?v=1"></script>
+</body>
+</html>

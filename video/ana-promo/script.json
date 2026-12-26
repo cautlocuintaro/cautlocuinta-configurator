@@ -1,0 +1,32 @@
+[
+ {
+  "id": "1-salut",
+  "scena": "Ana",
+  "text": "Viitorul imobiliarelor e aici. Sunt Ana, de la Cautlocuința."
+ },
+ {
+  "id": "2-vand",
+  "scena": "Vând",
+  "text": "Vrei să vinzi? Îmi povestești locuința, eu fac anunțul și îți spun cât valorează."
+ },
+ {
+  "id": "3-inchiriez",
+  "scena": "Închiriez",
+  "text": "O dai în chirie? Îți găsim chiriași verificați, fără exclusivitate."
+ },
+ {
+  "id": "4-cumpar",
+  "scena": "Cumpăr",
+  "text": "Vrei să cumperi? Îți arăt locuințele potrivite, zonele și rata la bancă."
+ },
+ {
+  "id": "5-chirie",
+  "scena": "Caut chirie",
+  "text": "Cauți chirie? Îți găsesc variante pe bugetul tău, în câteva minute."
+ },
+ {
+  "id": "6-final",
+  "scena": "Ana",
+  "text": "Fără formulare: vorbești normal, cu vocea sau în scris. Viitorul imobiliarelor e aici, cu Ana de la Cautlocuința."
+ }
+]

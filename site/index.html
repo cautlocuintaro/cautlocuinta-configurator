@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cautlocuinta.ro · Hai să-ți găsim casa</title>
+<link rel="icon" type="image/png" href="media/brand/favicon.png?v=3">
+<link rel="apple-touch-icon" href="media/brand/favicon.png?v=3">
+<meta name="description" content="Configurează-ți căutarea ca într-un joc: cine ești, cu cine locuiești, unde vrei să fie casa. Primești locuințe din București cu risc seismic, costuri de iarnă și vară, distanțe reale și randament.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<link rel="stylesheet" href="assets/home.css?v=8">
+<link rel="stylesheet" href="assets/game.css?v=81">
+<link rel="stylesheet" href="assets/portof.css?v=2">
+</head>
+<body class="pick">
+<header id="hdr"><div class="pill">
+  <a href="index.html" class="logo"><i class="brandmark" role="img" aria-label="Cautlocuința.ro"></i></a>
+  <nav class="nav"><a href="#game" data-seg="sale">Caută locuință</a><a href="portofoliu.html">Portofoliu</a><a href="proprietar.html?tx=sale">Vinde sau închiriază</a><a href="studio.html">Ana Live</a><a href="#contact">Contact</a></nav>
+  <button class="micbtn" id="micBtn" aria-label="Spune ce cauți"><i>🎙</i><span>Spune ce cauți</span></button>
+</div></header>
+
+<section id="start" aria-label="Ce vrei să faci?">
+  <div class="aurora"><i></i><i></i><i></i></div>
+  <div class="st-wrap">
+    <p class="st-kick"><span class="dot"></span>Imobiliare în București, fără formulare plictisitoare</p>
+    <h1 class="st-h">Ce vrei să faci <span class="g">azi?</span></h1>
+    <div class="st-grid">
+      <div class="st-group"><span class="st-gl">Am o proprietate</span>
+        <a class="seg seg-sell" href="proprietar.html?tx=sale" style="--d:0ms">
+          <span class="seg-img"><img src="media/props/ext-nou.jpg" alt=""><em class="tag">De vânzare</em></span>
+          <span class="seg-t"><b>Vând</b><small>Afli cât valorează și o vindem pentru tine</small></span><i class="ar">→</i></a>
+        <a class="seg seg-let" href="proprietar.html?tx=rent" style="--d:80ms">
+          <span class="seg-img"><img src="media/props/B-living.jpg" alt=""><em class="tag">De închiriat</em></span>
+          <span class="seg-t"><b>Închiriez</b><small>Găsim chiriași verificați pentru locuința ta</small></span><i class="ar">→</i></a>
+      </div>
+      <div class="st-group"><span class="st-gl">Caut o locuință</span>
+        <button class="seg seg-buy" data-seg="sale" style="--d:160ms">
+          <span class="seg-img cast3"><img src="media/game/woman.jpg" alt=""><img src="media/game/man.jpg" alt=""><img src="media/game/girl.jpg" alt=""></span>
+          <span class="seg-t"><b>Cumpăr</b><small>Configurează-ți căutarea ca într-un joc</small></span><i class="ar">→</i></button>
+        <button class="seg seg-rent" data-seg="rent" style="--d:240ms">
+          <span class="seg-img cast3"><img src="media/game/teen.jpg" alt=""><img src="media/game/cat.jpg" alt="" class="pet"></span>
+          <span class="seg-t"><b>Caut chirie</b><small>Sunt chiriaș și vreau să mă mut</small></span><i class="ar">→</i></button>
+      </div>
+    </div>
+    <p class="st-cont" id="stCont" hidden></p>
+  </div>
+</section>
+
+<section id="portof" aria-label="Din portofoliul nostru"><div class="pf-wrap" id="pfHome">
+  <div class="pf-resume" id="pfResume" hidden></div>
+  <div class="pf-head">
+    <div><p class="st-kick"><span class="dot"></span>Actualizat zilnic</p>
+      <h2>Din portofoliul nostru. <span class="g">Locuințe reale, acum.</span></h2>
+      <p><b id="pfCount">101</b> locuințe în București: <b id="pfSaleN">51</b> de vânzare și <b id="pfRentN">50</b> de închiriat, fiecare cu fișă completă și istoric de preț.</p></div>
+    <a class="pf-all" href="portofoliu.html">Explorează portofoliul <i>→</i></a>
+  </div>
+  <div class="pf-bar">
+    <div class="pf-tabs" id="pfTabs" role="group" aria-label="Arată"><button class="on" data-k="all">Toate</button><button data-k="sale">De vânzare</button><button data-k="rent">De închiriat</button><button data-k="new">Noi pe piață</button><button data-k="drop">Preț scăzut</button></div>
+    <div class="pf-arr"><button id="pfPrev" aria-label="Înapoi">‹</button><button id="pfNext" aria-label="Înainte">›</button></div>
+  </div>
+  <div class="pf-strip" id="pfStrip"></div>
+  <div class="pf-go">
+    <b>Vrei doar ce ți se potrivește?<small>Alege ce vrei să faci și te ghidăm pas cu pas.</small></b>
+    <div class="pf-gl">
+      <button data-seg="sale"><i>🔑</i>Cumpăr</button><button data-seg="rent"><i>🛋</i>Caut chirie</button>
+      <a href="proprietar.html?tx=sale"><i>🏷</i>Vând</a><a href="proprietar.html?tx=rent"><i>📄</i>Închiriez</a>
+      <a class="pf-x" href="portofoliu.html">Explorează tot portofoliul →</a>
+    </div>
+  </div>
+</div></section>
+
+<section id="anaLive" aria-label="Ana Live, asistent imobiliar">
+  <div class="al-card">
+    <div class="al-txt">
+      <p class="al-kick"><span class="al-dot"></span>Nou · Ana Live</p>
+      <h2 class="al-h">Asistentul tău imobiliar<br><span class="g">pentru orice ai de făcut.</span></h2>
+      <p class="al-sub">Vinzi, închiriezi, cumperi sau cauți chirie? Îi spui Anei, cu vocea sau în scris, iar ea construiește pagina cât vorbiți: anunțul și prețul corect pentru proprietari, locuințele potrivite, zonele și rata la bancă pentru cei care caută.</p>
+      <div class="al-int" role="group" aria-label="Alege ce vrei să faci cu Ana">
+        <a href="studio.html?ana=vand"><i>€</i><span><b>Vând</b><small>preț corect și anunț gata</small></span></a>
+        <a href="studio.html?ana=inchiriez"><i>⚿</i><span><b>Dau în chirie</b><small>chiriași verificați</small></span></a>
+        <a href="studio.html?ana=cumpar"><i>⌂</i><span><b>Cumpăr</b><small>locuințe, zone, rată</small></span></a>
+        <a href="studio.html?ana=chirie"><i>⚲</i><span><b>Caut chirie</b><small>chirii pe bugetul tău</small></span></a>
+      </div>
+      <ul class="al-ben">
+        <li><b>Fără formulare.</b> Vorbești normal, Ana notează tot, de la etaj până la buget.</li>
+        <li><b>Vezi, nu doar auzi.</b> Fiecare lucru spus devine un bloc vizual.</li>
+        <li><b>Te duce până la capăt.</b> Programează vizionări și te pune în legătură cu agentul.</li>
+      </ul>
+      <div class="al-cta"><a class="al-go" href="studio.html"><span class="vwave"><i></i><i></i><i></i><i></i><i></i></span>Vorbește cu Ana</a><a class="al-go al-chat" href="studio.html?mod=chat"><i>💬</i>Scrie-i Anei</a></div>
+      <small class="al-note">Cu vocea sau în scris, ca pe chat. Merge și pe telefon.</small>
+          </div>
+    <div class="al-demo" aria-hidden="true">
+      <div class="al-orb"><i></i><b>A</b></div>
+      <div class="al-say">„Ți-am pus familia pe ecran. Pentru voi recomand minim 3 camere.”</div>
+      <div class="al-b b1"><em>Cine se mută</em><span class="al-fam"><img src="media/game/man.jpg" alt=""><img src="media/game/woman.jpg" alt=""><img src="media/game/girl.jpg" alt=""></span></div>
+      <div class="al-b b2"><em>Bugetul tău</em><strong>160.000 €</strong><span class="al-bars"><i style="height:45%"></i><i style="height:70%"></i><i style="height:60%"></i><i style="height:95%"></i><i class="o" style="height:30%"></i><i class="o" style="height:55%"></i></span></div>
+      <div class="al-b b3"><em>Drumul până la birou</em><span class="al-line"><i style="width:62%"></i></span><small>🚗 28 min · 🚇 32 min</small></div>
+      <div class="al-b b4"><em>Rata la bancă</em><strong>764 €<small>/lună</small></strong></div>
+    </div>
+  </div>
+</section>
+
+<section id="team" aria-label="Echipa Cautlocuinta.ro">
+  <div class="tm-wrap">
+    <p class="st-kick"><span class="dot"></span>Oamenii din spatele platformei</p>
+    <h2 class="tm-h">Echipa care <span class="g">te ajută.</span></h2>
+    <p class="tm-sub"><b id="tmN">51</b> de agenți și specialiști pe București și Ilfov. Fiecare căutare are un om dedicat, de la prima vizionare până la semnătură.</p>
+    <div class="tm-f" id="tmF" role="group" aria-label="Filtrează după rol"></div>
+    <div class="tm-grid" id="tmGrid"></div>
+  </div>
+</section>
+
+<section id="game">
+  <div class="aurora"><i></i><i></i><i></i></div>
+  <div class="g-wrap">
+    <div class="g-top">
+      <div class="levels" id="levels"></div>
+      <div class="g-actions"><span class="countpill"><span class="dot"></span><b id="countN">0</b><span id="countW">locuințe se potrivesc</span><span class="cp-near" id="countA" hidden></span></span><button class="reset" id="resetBtn">Ia-o de la capăt</button></div>
+    </div>
+    <div class="g-stage">
+      <div class="g-panel"><div class="g-step" id="gstep"></div></div>
+      <div class="g-scenewrap" id="sceneWrap">
+        <div class="scene">
+          <div class="bgsun"></div><div class="floor"></div>
+          <div class="cap"><span class="t"><i></i>Poza ta de familie</span><span class="photo-meter"><span class="m"><i id="meterBar"></i></span><span id="meterTxt">0%</span></span></div>
+          <div class="cast" id="cast"></div>
+          <div class="scene-empty" id="sceneEmpty" style="display:none"><div><b>Poza e goală</b>Alege-ți personajul.</div></div>
+          <div class="complete" id="complete"></div>
+        </div>
+        <div class="gmap"><div id="gmap"></div>
+          <div class="mapstrip"><span class="faces" id="mapFaces"></span>Unde vă vedeți acasă?</div>
+          <div class="maphelp" id="mapHelp">Atinge harta ca să pui primul punct</div></div>
+        <div class="flash" id="flash"></div><div class="confetti" id="confetti"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="results" id="rezultate" hidden>
+  <div class="critwrap"><div class="wrap cw"><div class="critbar" id="critbar"></div><button class="crit cvoice" id="critVoice">🎙 Spune altfel</button></div></div>
+  <div class="wrap res-head"><h2 id="resTitle"></h2></div>
+  <div class="wrap layout">
+    <div class="cards" id="cards"></div>
+    <div class="mapcol"><div id="rmap" style="width:100%;height:100%"></div></div>
+  </div>
+</section>
+
+<section class="ct" id="contact"><div class="wrap">
+  <div class="ct-in">
+    <div class="ct-l"><span class="ct-k">Contact</span><h2>Vorbește cu un om, <span>nu cu un formular.</span></h2><p>Agenții Cautlocuința îți răspund luni–sâmbătă, 09:00–20:00. De obicei în mai puțin de 2 ore.</p>
+      <div class="ct-btns"><a class="ct-b ct-call" href="tel:+40733355359"><i>✆</i><span><small>Sună-ne</small>0733 355 359</span></a><a class="ct-b ct-wa" href="https://wa.me/40733355359?text=Bun%C4%83%2C%20v%C4%83%20scriu%20de%20pe%20Cautlocuinta.ro" target="_blank" rel="noopener"><i>✉</i><span><small>Scrie-ne pe</small>WhatsApp</span></a></div></div>
+    <div class="ct-r">
+      <div class="ct-row"><i>✆</i><div><small>Telefon</small><a href="tel:+40733355359">0733 355 359</a></div></div>
+      <div class="ct-row"><i>@</i><div><small>Email</small><a href="mailto:office@cautlocuinta.ro">office@cautlocuinta.ro</a></div></div>
+      <div class="ct-row"><i>⌂</i><div><small>Birou</small><span>Str. Năvodari nr. 20, Sector 1, București</span></div></div>
+      <div class="ct-row"><i>◷</i><div><small>Program</small><span>Luni–sâmbătă, 09:00–20:00</span></div></div>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="fgrid"><div><div class="logo"><i class="brandmark" role="img" aria-label="Cautlocuința.ro"></i></div><p style="margin-top:12px;max-width:380px">Căutarea locuinței, construită în jurul vieții tale: familie, drumuri zilnice, buget real, clădiri sigure.</p></div>
+  <div><b>Caută</b><br><br><a href="#game">Configurator</a></div>
+  <div><b>Proprietari</b><br><br><a href="#">Listează la noi</a></div>
+  <div><b>Agenție</b><br><br><a href="#">Despre noi</a><br><a href="#">Cum calculăm</a></div></div>
+  <p style="margin-top:34px;font-size:12px">© 2026 Freim Estate SRL · Versiune demo: anunțurile marcate „demo” sunt fictive; doar CLC-5127 provine din pro.CLC. Timpii de deplasare, chiriile și valorile estimate sunt orientative. Hartă © OpenStreetMap.</p>
+</div></footer>
+
+<div class="voice" id="voice" role="dialog" aria-label="Ana, asistenta vocală">
+  <div class="va">
+    <button class="va-grab" id="vgrab" aria-label="Restrânge sau extinde"><i></i></button>
+    <div class="va-head">
+      <div class="va-ava" id="orb"><i></i><span>A</span></div>
+      <div class="va-who"><b>Ana <em>completează live</em></b><span id="vstat">Asistenta ta</span><p class="va-mini" id="vmini"></p></div>
+      <button class="va-ic" id="vmute" aria-label="Sunet pornit sau oprit">🔊</button>
+      <button class="va-ic" id="vmin" aria-label="Restrânge">⌄</button>
+      <button class="va-ic" id="vclose" aria-label="Închide">×</button>
+    </div>
+    <div class="va-prog"><i id="vprog"></i></div>
+    <div class="va-chat" id="vchat" aria-live="polite"></div>
+    <div class="va-quick" id="vquick"></div>
+    <div class="va-in">
+      <button class="va-mic" id="vmic" aria-label="Răspunde cu vocea"><span class="vwave"><i></i><i></i><i></i><i></i><i></i></span><em>🎙</em></button>
+      <input id="vtxt" type="text" autocomplete="off" enterkeyhint="send" placeholder="Răspunde cu vocea sau scrie…">
+      <button class="va-send" id="vsend" aria-label="Trimite">→</button>
+    </div>
+  </div>
+</div>
+<aside class="sheet" id="sheet" aria-label="Fișa locuinței"></aside>
+<div class="lb" id="lb" role="dialog" aria-label="Fotografii">
+  <div class="lb-top"><span class="lb-c" id="lbCount"></span><span class="lb-r" id="lbRoom"></span><button id="lbGrid" aria-label="Toate fotografiile">▦ Toate</button><button id="lbX" aria-label="Închide">×</button></div>
+  <button class="lb-nav prev" id="lbPrev" aria-label="Anterioara">‹</button>
+  <div class="lb-stage" id="lbStage"><img id="lbImg" alt=""></div>
+  <button class="lb-nav next" id="lbNext" aria-label="Următoarea">›</button>
+  <div class="lb-strip" id="lbStrip"></div>
+  <div class="lb-grid" id="lbGridV"></div>
+</div>
+<button class="fab" id="fab" aria-label="Spune ce cauți"><i>🎙</i><span>Spune ce cauți</span></button>
+<div class="toast" id="toast"></div>
+<script src="assets/choose.js?v=3"></script>
+<script src="assets/game.js?v=109"></script>
+<script type="module" src="assets/ana-live.js?v=14"></script>
+<script src="assets/team.js?v=5" defer></script>
+<script src="assets/ana-avatar.js?v=3" defer></script>
+<script src="assets/tabbar.js?v=7" defer></script>
+<script src="assets/account.js?v=1"></script>
+<script src="assets/portof.js?v=3"></script>
+</body>
+</html>

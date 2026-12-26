@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cautlocuinta.ro · Spune-ne cum vrei să trăiești</title>
+<meta name="description" content="Caută apartamente și case de închiriat sau de vânzare în București după cum vrei să trăiești: metrou aproape, liniște, școli, buget real. Date verificate, costuri totale, distanțe reale.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<link rel="stylesheet" href="assets/home.css?v=4">
+</head>
+<body>
+<div id="prog"></div>
+<header id="hdr"><div class="pill">
+  <a href="index.html" class="logo"><i>⌂</i>Cautlocuinta<span>.ro</span></a>
+  <nav class="nav"><a href="#rezultate" data-tx="rent">Închiriere</a><a href="#rezultate" data-tx="sale">Vânzare</a><a href="#stil">După stil de viață</a><a href="#diferit">De ce noi</a></nav>
+  <button class="savedbtn" id="savedBtn">♥ Salvate <b id="savedN">0</b></button>
+</div></header>
+
+<section class="hero" id="top">
+  <div class="aurora"><i></i><i></i><i></i></div>
+  <div class="dots"></div>
+  <div class="spot" id="spot"></div>
+  <div class="floaters" id="floaters"></div>
+  <div class="wrap hero-in">
+    <span class="eyebrow"><span class="live"></span><span id="heroCount">—</span> locuințe verificate în București, actualizate azi</span>
+    <h1>
+      <span class="split-line"><span>Spune-ne cum</span></span>
+      <span class="split-line"><span>vrei să <span class="grad">trăiești.</span></span></span>
+    </h1>
+    <p class="sub">Găsim locuința <span class="rotator" id="rotator"><b>aproape de metrou.</b><b>lângă un parc.</b><b>cu loc de parcare.</b><b>bună pentru copii.</b><b>în bugetul tău real.</b></span><br>Cu costul total pe lună, distanțe reale și acte verificate.</p>
+
+    <div class="builder" id="builder">
+      <div class="sentence" id="sentence"></div>
+      <div class="prio-h"><b>Ce contează cel mai mult pentru tine?</b><span>Alege oricâte. Ordonăm rezultatele după potrivire.</span></div>
+      <div class="prios" id="prios"></div>
+      <div class="builder-foot">
+        <div class="livecount"><b id="liveN">0</b><span id="liveTxt">locuințe se potrivesc</span></div>
+        <a href="#rezultate" class="btn btn-n cta" id="ctaBtn">Arată-mi potrivirile <span class="ar">→</span></a>
+      </div>
+    </div>
+    <div class="scrollhint"><i></i>sau derulează</div>
+  </div>
+</section>
+
+<div class="marq" id="marq"><div class="row" id="marqRow"></div></div>
+
+<section class="results" id="rezultate">
+  <div class="wrap res-head">
+    <div><span class="eyebrow rv">Rezultatele tale</span><h2 class="rv" style="margin-top:14px"><span class="num" id="resN">0</span> <span id="resWord">locuințe</span> <span class="g" id="resSub">pe placul tău.</span></h2></div>
+  </div>
+  <div class="bar" id="bar"><div class="wrap" id="barIn"></div></div>
+  <div class="wrap layout">
+    <div class="cards" id="cards"></div>
+    <div class="mapcol"><div id="map"></div></div>
+  </div>
+</section>
+
+<section class="sec" id="stil"><div class="wrap">
+  <span class="eyebrow rv">Caută după stil de viață</span>
+  <h2 class="rv" style="margin-top:14px">Nu știi exact ce cauți? <span class="g">Începe de aici.</span></h2>
+  <p class="lead rv">Fiecare scurtătură îți configurează căutarea cu un click. O poți ajusta apoi cum vrei.</p>
+  <div class="life" id="life"></div>
+</div></section>
+
+<section class="sec" id="diferit" style="padding-top:0"><div class="wrap">
+  <span class="eyebrow rv">De ce Cautlocuinta.ro</span>
+  <h2 class="rv" style="margin-top:14px">Tot ce vrei să afli, <span class="g">înainte de vizionare.</span></h2>
+  <div class="promise">
+    <div class="pr rv"><div class="ic"></div><div class="n" data-count="100" data-suf="%">0</div><h3>Sursa fiecărei informații</h3><p>Fiecare informație e marcată: verificată de agent, din acte sau declarată de proprietar.</p></div>
+    <div class="pr rv d1"><div class="ic"></div><div class="n">1 cifră</div><h3>Costul total, nu doar chiria</h3><p>Chirie sau rată, întreținere, utilități pe sezoane, taxe la intrare. Totul adunat.</p></div>
+    <div class="pr rv d2"><div class="ic"></div><div class="n" data-count="18" data-suf="+">0</div><h3>Locuri reale din jur</h3><p>Stația, magazinul, școala, parcul. Cu nume și minute pe jos, calculate din adresa exactă.</p></div>
+    <div class="pr rv d3"><div class="ic"></div><div class="n" data-count="2" data-suf=" h">0</div><h3>Răspuns la vizionare</h3><p>Programezi online, agentul confirmă în maximum 2 ore și îți trimite adresa exactă.</p></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="fgrid"><div><div class="logo"><i>⌂</i>Cautlocuinta<span>.ro</span></div><p style="margin-top:12px;max-width:380px">O pagină dedicată pentru fiecare proprietate, cu date reale calculate din adresa exactă și sursa marcată pentru fiecare informație.</p></div>
+  <div><b>Caută</b><br><br><a href="#rezultate" data-tx="rent">De închiriat</a><br><a href="#rezultate" data-tx="sale">De vânzare</a><br><a href="#stil">După stil de viață</a></div>
+  <div><b>Proprietari</b><br><br><a href="#">Listează la noi</a><br><a href="#">Oferta pentru proprietari</a></div>
+  <div><b>Agenție</b><br><br><a href="#">Despre noi</a><br><a href="#">Cum calculăm</a><br><a href="#">Termeni · Confidențialitate</a></div></div>
+  <p style="margin-top:34px;font-size:12px">© 2026 Freim Estate SRL · Cautlocuinta.ro · Versiune demo: anunțurile marcate „demo” sunt fictive; doar CLC-5127 provine din pro.CLC. Timpii de navetă din căutare sunt estimări din distanță. Hartă © OpenStreetMap, © CARTO.</p>
+</div></footer>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-hidden="true"></aside>
+<div class="dfoot" id="dfoot"></div>
+<div class="pop" id="pop"></div>
+<div class="toast" id="toast"></div>
+<script src="assets/home.js?v=4"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "tools": {
+    "actualizeaza_profil": "tool_1401m9p14zg8f0kbaqjhdsztythv",
+    "adauga_zona": "tool_6701m9p14zqmffjb5expy2db5x8h",
+    "sterge_zona": "tool_4201m9p14zx7f47te0sbgxmqr2z1",
+    "seteaza_destinatie": "tool_6501m9p1502sfq88qr4n9sgdedm0",
+    "arata_bloc": "tool_3001m9p1508vf43884q2rnw3q1nd",
+    "ascunde_bloc": "tool_6101m9p150ejejgrzcvg0rtajap0",
+    "stare_studio": "tool_1201m9p150kxeg4r83bgmtnthyvr",
+    "mergi_la_proprietar": "tool_3801m9p55tnxez5sxb2dyscvw4hg",
+    "incheie_conversatia": "tool_3301m9qac96heb69hkqm0jtxeb6y"
+  },
+  "agentId": "agent_8101m9p150s4efhah80pn5d688sa"
+}

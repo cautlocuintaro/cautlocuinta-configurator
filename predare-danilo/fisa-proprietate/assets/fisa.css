@@ -1,0 +1,8 @@
+/* fișa independentă: fără buton de închidere, cu alegerea proprietății în locul lui „Înapoi” */
+.sheet{transition:none}
+.sh-top .x{display:none!important}
+.fs-pick{position:relative;flex-shrink:0;height:40px;padding:0 16px;border-radius:99px;background:var(--bg);font-weight:700;font-size:13.5px;color:var(--ink);white-space:nowrap;display:flex;align-items:center;gap:8px;cursor:pointer;transition:background .2s}
+.fs-pick:hover{background:#e6ebf2}
+.fs-pick select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:16px}
+.fs-ic{font-size:15px;line-height:1}
+@media(max-width:640px){.fs-pick{order:-1;width:42px;height:42px;padding:0;justify-content:center}.fs-t{display:none}}
